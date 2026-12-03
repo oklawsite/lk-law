@@ -516,7 +516,6 @@
     <nav class="nav-links" id="navMenu" aria-label="ניווט ראשי">
         <a href="#about" onclick="toggleMenu()">אודות</a>
         <a href="#services" onclick="toggleMenu()">תחומי התמחות</a>
-        <a href="#achievements" onclick="toggleMenu()">הישגים</a>
         <a href="#mediation" onclick="toggleMenu()">מרכז הגישור</a>
         <a href="#contact" onclick="toggleMenu()">צור קשר</a>
     </nav>
@@ -686,7 +685,8 @@
     </div>
 </section>
 
-<section id="achievements" class="section fade-on-scroll" style="background: #f1f5f9;">
+<!-- Hidden 03.12.2026 by Ofer until a separate review of the achievements. -->
+<section id="achievements" class="section fade-on-scroll" style="background: #f1f5f9;" hidden>
     <div class="section-title">
         <h2>הישגים משפטיים נבחרים</h2>
         <div class="divider"></div>
@@ -694,11 +694,6 @@
     </div>
     <div class="slider-wrap">
         <div class="slide-group active">
-            <div class="card-item"><h3>ביטול מכרז עירייה</h3><p>הצלחה בעתירה מנהלית: בית המשפט ביטל מכרז של עיריית קרית מוצקין עקב פגמים מהותיים וחוסר תום לב.</p></div>
-            <div class="card-item"><h3>תקדים: עובדת בהריון</h3><p>פיצויים חסרי תקדים לעובדת שפוטרה ללא היתר בזמן הריון, כולל עוגמת נפש משמעותית.</p></div>
-            <div class="card-item"><h3>זיכוי פלילי לעסק</h3><p>זיכוי מלא לפאב מוביל מאישומים על הפרת חוק למניעת עישון, תוך הוכחת אכיפה סבירה.</p></div>
-        </div>
-        <div class="slide-group">
             <div class="card-item"><h3>הסדר חוב ענק</h3><p>מחיקת מיליוני שקלים חובות עבור לקוח עסקי בהליך מורכב מול הנושים והבנקים.</p></div>
             <div class="card-item"><h3>דחיית תביעת דיבה</h3><p>הגנה מוצלחת על איש ציבור בתביעת לשון הרע, שהסתיימה בדחיית התביעה ופסיקת הוצאות.</p></div>
             <div class="card-item"><h3>שחרור פרויקט נדל"ן</h3><p>פתרון סבך משפטי בפרויקט תמ"א 38 תקוע, ואפשרות חידוש הבנייה לרווחת הדיירים.</p></div>
@@ -708,27 +703,21 @@
 
 <section id="media" class="section fade-on-scroll" style="background: white;">
     <div class="section-title">
-        <h2>כתבו עלינו</h2>
+        <h2>כתבות של עו"ד עופר כגן</h2>
         <div class="divider"></div>
-        <div class="sub-title">סיקור עיתונאי ופסקי דין נבחרים</div>
+        <div class="sub-title">מאמרים שכתב עו"ד עופר כגן</div>
     </div>
     <div class="why-grid">
         <div class="why-item media-card">
-            <div class="media-source">Ynet</div>
-            <h3>פיטורים בהריון</h3>
-            <p>בית הדין קיבל את תביעתנו וקבע: פיטורי עובדת בהריון היו שלא כדין. העובדת פוצתה בכ-45,000 ש"ח.</p>
-            <a href="http://www.ynet.co.il/articles/0,7340,L-4566466,00.html" target="_blank" rel="noopener" class="read-more-btn">לקריאת הכתבה <i class="fas fa-external-link-alt"></i></a>
-        </div>
-        <div class="why-item media-card">
             <div class="media-source">פסקדין</div>
-            <h3>זיכוי פאב מעישון</h3>
-            <p>ניצחון בבית המשפט: זיכוי מלא לפאב "דבלין" מאישומים על אי-מניעת עישון, לאחר שהוכחנו אכיפה יעילה.</p>
+            <h3>פאב "דבלין" והחוק למניעת עישון</h3>
+            <p>כתבה של עו"ד עופר כגן על פסק דין שזיכה פאב מאישומים לפי החוק למניעת עישון.</p>
             <a href="http://www.psakdin.co.il/Document/%D7%A4%D7%A7%D7%97%D7%99%D7%9D-%D7%AA%D7%A4%D7%A1%D7%95-%D7%9E%D7%A2%D7%A9%D7%A0%D7%99%D7%9D-%D7%91%D7%A4%D7%90%D7%91-%D7%93%D7%91%D7%9C%D7%99%D7%9F-%C2%A0%E2%80%93-%D7%94%D7%A9%D7%95%D7%A4%D7%98-%D7%96%D7%99%D7%9B%D7%94-%D7%9E%D7%94%D7%90%D7%99%D7%A9%D7%95%D7%9E%D7%99%D7%9D#.VQlUltKsUVI" target="_blank" rel="noopener" class="read-more-btn">לקריאת הכתבה <i class="fas fa-external-link-alt"></i></a>
         </div>
         <div class="why-item media-card">
             <div class="media-source">פסקדין</div>
-            <h3>ביטול מכרז עירייה</h3>
-            <p>בית המשפט קיבל את העתירה שהגשנו ועצר מכרז פגום של עיריית קרית מוצקין בשל חשש להטיה.</p>
+            <h3>מכרז עיריית קרית מוצקין</h3>
+            <p>כתבה של עו"ד עופר כגן בשאלה אם עיריית קרית מוצקין ניסתה להטות מכרז.</p>
             <a href="http://www.psakdin.co.il/Document/%D7%94%D7%90%D7%9D-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%A7%D7%A8%D7%99%D7%AA-%D7%9E%D7%95%D7%A6%D7%A7%D7%99%D7%9F-%D7%A0%D7%99%D7%A1%D7%AA%D7%94-%D7%9C%D7%94%D7%98%D7%95%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96#.Vbc8jLNViko" target="_blank" rel="noopener" class="read-more-btn">לקריאת הכתבה <i class="fas fa-external-link-alt"></i></a>
         </div>
     </div>
@@ -1031,7 +1020,6 @@
         { name: "דוד לוי", role: "בעלים רשת קמעונאית", text: "הליווי השוטף של המשרד מעניק לי שקט נפשי. הטיפול בחוזי העסקה, מול ספקים ובנושאי גבייה הוא מהיר, ענייני ותמיד רואה את טובת העסק." },
         { name: "יעל ש.", role: "לקוחה בתיק נדל\"ן", text: "נלחם עבורי בתיק מורכב מאוד מול קבלן שלא עמד בהתחייבויות. בזכות עופר קיבלתי פיצוי משמעותי והדירה נמסרה בזמן." },
         { name: "אביב ג.", role: "סמנכ\"ל כספים", text: "ניהול משבר חובות בצורה מבריקה. עופר הצליח להגיע להסדרים מול הבנקים שחסכו לחברה מיליוני שקלים ומנעו קריסה." },
-        { name: "שרה ב.", role: "תביעת עבודה", text: "פוטרתי בהריון ללא היתר. עופר לא ויתר, הגיש תביעה ותוך זמן קצר קיבלתי את כל הזכויות שלי כולל פיצוי על עוגמת נפש." },
         { name: "מוטי ק.", role: "יזם נדל\"ן", text: "ליווי בפרויקט תמ\"א 38. המשרד ידע לגשר בין הדיירים ליזם ולפתור פלונטרים משפטיים שנראו חסרי סיכוי. מקצוענים." },
         { name: "גלית ד.", role: "גירושין בשיתוף פעולה", text: "הילה המגשרת היא מלאך. הצליחה להביא אותנו להסכם הוגן ומכבד, כשהילדים במרכז, בלי מלחמות מיותרות." },
         { name: "חברת בניה בע\"מ", role: "ליטיגציה מסחרית", text: "ניצחון מוחץ בתביעה מול ספק משנה. עופר הגיע מוכן לכל דיון, שלט בפרטים הקטנים ופירק את טענות הצד השני." },
