@@ -539,10 +539,10 @@
 
 <div class="ticker-wrap">
     <div class="ticker-label"><i class="fas fa-newspaper" style="margin-left: 10px;"></i> חדשות ועדכונים</div>
-    <div class="ticker-text">
+    <div class="ticker-text" id="tickerText">
         <a href="https://www.gov.il/he/service/request-assignment-number-for-tax-invoice" target="_blank" rel="noopener">רשות המסים: מ-1.6.2026 נדרש מספר הקצאה בחשבונית מס מעל 5,000 ש"ח (לפני מע"מ)</a>
         <a href="#services" data-tab="labor">פסק דין תקדימי בבית הדין הארצי: פיצויים מוגדלים בגין פיטורי עובדת בהריון</a>
-        <a href="#achievements">הצלחה למשרדנו: זיכוי מלא בתיק רישוי עסקים מורכב נגד רשות מקומית בשרון</a>
+        <a href="#achievements" data-fixed>הצלחה למשרדנו: זיכוי מלא בתיק רישוי עסקים מורכב נגד רשות מקומית בשרון</a>
     </div>
 </div>
 
@@ -895,6 +895,37 @@
             if (btn) { btn.click(); }
         });
     });
+
+    // --- Live ticker ---
+    // news.json is written once a day by a job on the office machine (allowlisted sources,
+    // blocked names, last good list kept on failure). If it is missing or empty the static
+    // items above stay as they are. Items marked data-fixed always stay.
+    (function () {
+        var box = document.getElementById('tickerText');
+        if (!box || !window.fetch) { return; }
+        fetch('news.json', { cache: 'no-cache' }).then(function (r) {
+            return r.ok ? r.json() : null;
+        }).then(function (doc) {
+            var items = (doc && doc.items || []).filter(function (i) {
+                return i && i.t && /^https?:\/\//.test(i.u || '');
+            });
+            if (!items.length) { return; }
+            for (var k = items.length - 1; k > 0; k--) {
+                var j = Math.floor(Math.random() * (k + 1)), tmp = items[k];
+                items[k] = items[j]; items[j] = tmp;
+            }
+            var fixed = Array.prototype.slice.call(box.querySelectorAll('a[data-fixed]'));
+            box.textContent = '';
+            items.slice(0, 6).forEach(function (i) {
+                var a = document.createElement('a');
+                a.href = i.u; a.target = '_blank'; a.rel = 'noopener nofollow';
+                a.textContent = (i.s ? i.s + ': ' : '') + i.t;
+                box.appendChild(a);
+            });
+            fixed.forEach(function (a) { box.appendChild(a); });
+            box.style.animationDuration = Math.max(40, Math.round(box.textContent.length / 6)) + 's';
+        }).catch(function () { /* keep the static items */ });
+    })();
 
     // --- Stats Counter (SLOWED DOWN) ---
     const counters = document.querySelectorAll('.stat-num[data-target]');
