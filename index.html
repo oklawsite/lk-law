@@ -540,9 +540,12 @@
 <div class="ticker-wrap">
     <div class="ticker-label"><i class="fas fa-newspaper" style="margin-left: 10px;"></i> חדשות ועדכונים</div>
     <div class="ticker-text" id="tickerText">
-        <a href="https://www.gov.il/he/service/request-assignment-number-for-tax-invoice" target="_blank" rel="noopener">רשות המסים: מ-1.6.2026 נדרש מספר הקצאה בחשבונית מס מעל 5,000 ש"ח (לפני מע"מ)</a>
-        <a href="#services" data-tab="labor">פסק דין תקדימי בבית הדין הארצי: פיצויים מוגדלים בגין פיטורי עובדת בהריון</a>
-        <a href="#achievements" data-fixed>הצלחה למשרדנו: זיכוי מלא בתיק רישוי עסקים מורכב נגד רשות מקומית בשרון</a>
+        <a href="https://www.globes.co.il/news/article.aspx?did=1001566149" target="_blank" rel="noopener nofollow">גלובס: חשד: רו"ח סייע ל-15 חברות ועוסקים להפיץ ולקזז חשבוניות פיקטיביות בסך 370 מיליון שקל</a>
+        <a href="http://www.btl.gov.il/About/news/Pages/December-pencion-early.aspx" target="_blank" rel="noopener nofollow">ביטוח לאומי: הקדמת מועד תשלום קצבאות לחודש דצמבר</a>
+        <a href="https://www.globes.co.il/news/article.aspx?did=1001565945" target="_blank" rel="noopener nofollow">גלובס: ביהמ"ש דחה תביעה ייצוגית נגד שופרסל: "אין הצדקה למדיניות של אפס תקלות"</a>
+        <a href="http://www.btl.gov.il/About/news/Pages/ElectionsUnemployment2026.aspx" target="_blank" rel="noopener nofollow">ביטוח לאומי: שימו לב: אפשר לקבל דמי אבטלה ולעבוד בתקופת הבחירות</a>
+        <a href="https://www.globes.co.il/news/article.aspx?did=1001565598" target="_blank" rel="noopener nofollow">גלובס: בצעד חריג: ניגוד העניינים בעירייה הוביל לפסילת ועדת הערר</a>
+        <a href="https://www.globes.co.il/news/article.aspx?did=1001566006" target="_blank" rel="noopener nofollow">גלובס: בגלל ה-AI: פירמות עורכי דין בדרך לקיצוץ עשרות משרות של מתמחים</a>
     </div>
 </div>
 
@@ -888,18 +891,10 @@
         evt.currentTarget.classList.add("active");
     }
 
-    // Ticker links that point at a practice-area tab open that tab before the page scrolls to #services.
-    document.querySelectorAll('a[data-tab]').forEach(function (a) {
-        a.addEventListener('click', function () {
-            var btn = document.querySelector('.tab-btn[onclick*="\'' + a.getAttribute('data-tab') + '\'"]');
-            if (btn) { btn.click(); }
-        });
-    });
-
     // --- Live ticker ---
     // news.json is written once a day by a job on the office machine (allowlisted sources,
     // blocked names, last good list kept on failure). If it is missing or empty the static
-    // items above stay as they are. Items marked data-fixed always stay.
+    // items above stay as they are. Items marked data-fixed (none today) always stay.
     (function () {
         var box = document.getElementById('tickerText');
         if (!box || !window.fetch) { return; }
