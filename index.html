@@ -540,10 +540,9 @@
 <div class="ticker-wrap">
     <div class="ticker-label"><i class="fas fa-newspaper" style="margin-left: 10px;"></i> חדשות ועדכונים</div>
     <div class="ticker-text">
-        <a href="#">רשות המסים: עדכון סכום חשבונית המס המחייבת מספר הקצאה ל-20,000 ש"ח החל מ-2025</a>
-        <a href="#">פסק דין תקדימי בבית הדין הארצי: פיצויים מוגדלים בגין פיטורי עובדת בהריון</a>
-        <a href="#">בג"ץ הוציא צו ביניים: סגירת גלי צה"ל הוקפאה והדיון נדחה</a>
-        <a href="#">הצלחה למשרדנו: זיכוי מלא בתיק רישוי עסקים מורכב נגד רשות מקומית בשרון</a>
+        <a href="https://www.gov.il/he/service/request-assignment-number-for-tax-invoice" target="_blank" rel="noopener">רשות המסים: מ-1.6.2026 נדרש מספר הקצאה בחשבונית מס מעל 5,000 ש"ח (לפני מע"מ)</a>
+        <a href="#services" data-tab="labor">פסק דין תקדימי בבית הדין הארצי: פיצויים מוגדלים בגין פיטורי עובדת בהריון</a>
+        <a href="#achievements">הצלחה למשרדנו: זיכוי מלא בתיק רישוי עסקים מורכב נגד רשות מקומית בשרון</a>
     </div>
 </div>
 
@@ -888,6 +887,14 @@
         document.getElementById(tabName).style.display = "block";
         evt.currentTarget.classList.add("active");
     }
+
+    // Ticker links that point at a practice-area tab open that tab before the page scrolls to #services.
+    document.querySelectorAll('a[data-tab]').forEach(function (a) {
+        a.addEventListener('click', function () {
+            var btn = document.querySelector('.tab-btn[onclick*="\'' + a.getAttribute('data-tab') + '\'"]');
+            if (btn) { btn.click(); }
+        });
+    });
 
     // --- Stats Counter (SLOWED DOWN) ---
     const counters = document.querySelectorAll('.stat-num[data-target]');
