@@ -27,6 +27,7 @@
 
     <title>עו"ד עופר כגן | משרד עורכי דין וגישור בהוד השרון</title>
     <link rel="preload" as="image" href="images/hero-bg.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="font" type="font/woff2" href="fonts/david-libre-hebrew-700-normal.woff2" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <noscript><style>.fade-on-scroll{opacity:1;transform:none}</style></noscript>
@@ -260,15 +261,20 @@
         .nav-links a:hover::after { width: 100%; }
         .hamburger { display: none; color: var(--accent); font-size: 1.6rem; cursor: pointer; position: absolute; left: 20px; top: 30px; z-index: 2001; }
 
-        /* Hero Section - V7 Design */
-        .hero { 
-            background-color: var(--bg-deep);
-            background-image: linear-gradient(rgba(10, 30, 51, 0.9), rgba(10, 30, 51, 0.7)), url('images/hero-bg.webp');
-            background-size: cover; background-position: center 30%; height: 55vh; min-height: 450px; 
-            display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); padding: 0 20px; 
-        }
-        .hero-content h1 { font-size: 3rem; text-shadow: 0 4px 10px rgba(0,0,0,0.5); line-height: 1.2; margin-bottom: 15px; border-bottom: 4px solid var(--accent); display: inline-block; padding-bottom: 15px; }
-        .hero p { font-size: 1.3rem; color: #cbd5e1; max-width: 800px; margin: 15px auto 0; font-weight: 400; }
+        @font-face { font-family: 'David Libre'; font-weight: 700; font-display: swap; src: url('fonts/david-libre-hebrew-700-normal.woff2') format('woff2'); unicode-range: U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F; }
+        @font-face { font-family: 'David Libre'; font-weight: 700; font-display: swap; src: url('fonts/david-libre-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Assistant'; font-weight: 400; font-display: swap; src: url('fonts/assistant-hebrew-400-normal.woff2') format('woff2'); unicode-range: U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F; }
+        @font-face { font-family: 'Assistant'; font-weight: 400; font-display: swap; src: url('fonts/assistant-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+        @font-face { font-family: 'Assistant'; font-weight: 600; font-display: swap; src: url('fonts/assistant-hebrew-600-normal.woff2') format('woff2'); unicode-range: U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F; }
+        @font-face { font-family: 'Assistant'; font-weight: 600; font-display: swap; src: url('fonts/assistant-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+        /* Hero: picture on top, text on a light panel (chosen by Ofer 26.12.2026) */
+        .hero { background: #fdfbf7; }
+        .hero-pic { height: 38vh; min-height: 210px; max-height: 380px; background: var(--bg-deep) url('images/hero-bg.webp') center 30% / cover no-repeat; border-bottom: 3px solid var(--accent); }
+        .hero-content { max-width: 760px; margin: 0 auto; padding: 32px 24px 48px; text-align: right; }
+        .hero h1 { font-family: 'David Libre', serif; font-size: 2.6rem; line-height: 1.25; color: var(--bg-deep); text-wrap: balance; margin-bottom: 12px; }
+        .hero p { font-family: 'Assistant', sans-serif; font-size: 1.15rem; line-height: 1.6; color: #5e554a; margin-bottom: 24px; }
+        .hero .cta-btn { background: var(--bg-deep); color: #fff; font-family: 'Assistant', sans-serif; font-weight: 600; font-size: 1rem; border-radius: 6px; min-height: 48px; justify-content: center; margin-top: 0; text-transform: none; letter-spacing: 0; box-shadow: none; }
+        .hero .cta-btn:hover { background: var(--accent); color: var(--bg-deep); }
         .cta-btn { background: var(--accent); color: var(--bg-deep); padding: 12px 35px; text-decoration: none; font-weight: 700; border-radius: 4px; display: inline-flex; align-items: center; margin-top: 25px; transition: 0.3s; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3); border:none; cursor: pointer; font-family: inherit;}
         .cta-btn:hover { background: white; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(255,255,255,0.3); }
 
@@ -452,7 +458,6 @@
 
         @media (max-width: 1024px) {
             .section { padding: 40px 5%; }
-            .hero { height: auto; padding: 100px 20px 50px; }
             .about-grid, .service-layout, .contact-section, .mediation-content { grid-template-columns: 1fr; gap: 40px; }
             .image-stack { height: 350px; margin-bottom: 30px; }
             .mediation-section, .contact-section { margin: 30px 20px; }
@@ -467,7 +472,8 @@
             .hamburger { display: block; }
             .nav-links { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-deep); padding: 20px; text-align: center; gap: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.5); z-index: 2000; }
             .nav-links.active { display: flex; }
-            .hero h1 { font-size: 2rem; }
+            .hero h1 { font-size: 1.9rem; }
+            .hero .cta-btn { display: flex; width: 100%; }
             .stats { flex-direction: column; gap: 30px; padding: 30px 20px; margin-top: -20px; }
             .service-list { grid-template-columns: 1fr; }
             .mediation-features { grid-template-columns: 1fr; }
@@ -529,10 +535,11 @@
 
 <main id="main">
 <section class="hero fade-on-scroll">
+    <div class="hero-pic" aria-hidden="true"></div>
     <div class="hero-content">
-        <h1>חשיבה אסטרטגית. תוצאות מוכחות.</h1>
-        <p>משרד עורכי דין בהוד השרון: 17 שנות מצוינות בליטיגציה מסחרית, דיני עבודה, נדל"ן ופתרונות חוב מורכבים. כשאתה צריך את הטובים ביותר לצידך.</p>
-        <a href="#contact" class="cta-btn">תיאום פגישת אסטרטגיה <i class="fas fa-arrow-left"></i></a>
+        <h1>ליטיגציה מסחרית, דיני עבודה, נדל"ן וגבייה</h1>
+        <p>משרד עורכי דין בהוד השרון, 17 שנות ניסיון, כולל ייצוג מעסיקים ובכירים</p>
+        <a href="#contact" class="cta-btn">תיאום פגישה</a>
     </div>
 </section>
 
