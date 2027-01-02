@@ -26,6 +26,7 @@
     <meta name="twitter:image" content="https://www.lk-law.co.il/images/portrait-og.jpg">
 
     <title>עו"ד עופר כגן | משרד עורכי דין וגישור בהוד השרון</title>
+<meta name="claude:search" content="Preview of a Hebrew, right-to-left law office home page with interaction effects. A fixed before/after switch turns the effects off and on. The contact form does not send.">
     <link rel="preload" as="image" href="images/hero-bg.webp" type="image/webp" fetchpriority="high">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
@@ -575,9 +576,9 @@
             </div>
         </div>
         <div class="about-text">
-            <h3>עו"ד עופר כגן – אסטרטג משפטי</h3>
+            <h3>עו"ד עופר כגן, אסטרטג משפטי</h3>
             <p>בעולם משפטי מורכב ודינמי, הניסיון הוא הנשק החזק ביותר. עם למעלה מ-17 שנים בחזית הליטיגציה הישראלית, עו"ד עופר כגן מביא עמו ידע עצום, הבנה עסקית חריפה ויכולת מוכחת לנהל משברים מורכבים ולהפוך את הקערה על פיה.</p>
-            <p>המשרד, הממוקם בלב העשייה העסקית בהוד השרון, מתמחה במתן מעטפת משפטית מלאה ("One Stop Shop") לחברות, אנשי עסקים ולקוחות פרטיים. אנו מאמינים בגישה פרואקטיבית: לא רק לכבות שריפות, אלא למנוע אותן מראש באמצעות תכנון אסטרטגי חכם.</p>
+            <p>המשרד, הממוקם בלב העשייה העסקית בהוד השרון, מתמחה במתן מעטפת משפטית מלאה ("One Stop Shop") לחברות, אנשי עסקים ולקוחות פרטיים. אנו מאמינים בגישה פרואקטיבית שלא מסתפקת בכיבוי שריפות ומונעת אותן מראש באמצעות תכנון אסטרטגי חכם.</p>
             <h3>הערכים שמובילים אותנו</h3>
             <p>לחימה חסרת פשרות עבור הלקוח, דיסקרטיות מוחלטת, וחשיבה מחוץ לקופסה הם נר לרגלינו. כל תיק מנוהל אישית על ידי השותפים הבכירים, תוך שילוב אמצעים טכנולוגיים מתקדמים ושיתוף פעולה עם מומחים מובילים בתחומם להשגת הניצחון.</p>
         </div>
@@ -600,7 +601,7 @@
         <div class="why-item">
             <div class="why-icon-box"><i class="fas fa-brain"></i></div>
             <h3>יצירתיות משפטית</h3>
-            <p>אנחנו לא רק קוראים את החוק – אנחנו יודעים איך להשתמש בו בחוכמה כדי להשיג יתרון אסטרטגי.</p>
+            <p>אנחנו לא רק קוראים את החוק, אנחנו גם יודעים איך להשתמש בו בחוכמה כדי להשיג יתרון אסטרטגי.</p>
         </div>
     </div>
 </section>
@@ -747,7 +748,7 @@
             <div class="mediation-badge"><i class="fas fa-certificate"></i> בהנהלת המגשרת עו"ד הילה דיין</div>
         </div>
         <div class="mediation-text">
-            <h2>המרכז לגישור ויישוב סכסוכים <span>בדרכי נועם</span></h2>
+            <h2>המרכז לגישור ויישוב סכסוכים</h2>
             <p>סכסוך משפטי לא חייב להסתיים במלחמה ארוכה ויקרה בבית המשפט. המרכז שלנו מציע אלטרנטיבה חכמה, מהירה ודיסקרטית לפתרון מחלוקות, תוך שליטה מלאה שלכם על התוצאה.</p>
             <div class="mediation-features">
                 <div class="m-feature"><i class="fas fa-users"></i> גישור משפחתי וגירושין</div>
@@ -1157,6 +1158,2852 @@
             clearTimeout(timer); timer = null;
         }
     }, { threshold: 0.25 }).observe(box);
+})();
+</script>
+<style>
+/* ============ PREVIEW SWITCH (BEFORE / AFTER) ============ */
+.footer { padding-bottom: 110px; }
+
+.fx-sw {
+  position: fixed;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2100;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(10, 30, 51, 0.94);
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  direction: rtl;
+  font-family: inherit;
+}
+.fx-sw-thumb {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  right: 3px;
+  width: calc(50% - 3px);
+  border-radius: 999px;
+  background: var(--accent);
+  pointer-events: none;
+  transform: translateX(0);
+  transition: transform .25s cubic-bezier(.4, 0, .2, 1);
+  z-index: 0;
+}
+.fx-sw.is-after .fx-sw-thumb {
+  transform: translateX(-100%);
+}
+.fx-sw-btn {
+  position: relative;
+  z-index: 1;
+  min-width: 60px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-light);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fx-sw-btn[aria-pressed="true"] {
+  color: var(--bg-deep);
+}
+.fx-sw-btn:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 2px;
+}
+
+/* ============ DEFAULT HIDDEN HELPERS (OFF = LIVE PAGE) ============ */
+.fx2-icon,
+.fx4-fill,
+.fx5-tr,
+.fx8-track,
+.fx8-check,
+.fx8-status,
+.fx9-pill,
+.fx10-line,
+.fx11-plus,
+.fx12-num,
+.fx13-clear,
+.fx13-err,
+.fx14-glow,
+.fx14-lit {
+  display: none;
+}
+.fx4-label,
+.fx8-label,
+.fx11-inner,
+.fx11-p,
+.fx13-wrap {
+  display: contents;
+}
+
+/* ============ 2. ARROW RELAY (Hero CTA) ============ */
+html.fx-2-on [data-fx="2"] {
+  min-height: 48px;
+  gap: 10px;
+  transition: transform .25s ease, opacity .25s ease;
+}
+html.fx-2-on [data-fx="2"] > i {
+  display: none;
+}
+html.fx-2-on [data-fx="2"] .fx2-icon {
+  position: relative;
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+html.fx-2-on [data-fx="2"] .fx2-ar {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  line-height: 1;
+  color: currentColor;
+}
+html.fx-2-on [data-fx="2"] .fx2-ar2 {
+  opacity: 0;
+}
+html.fx-2-on [data-fx="2"].fx-run .fx2-ar1 {
+  animation: fx2Out .55s ease forwards;
+}
+html.fx-2-on [data-fx="2"].fx-run .fx2-ar2 {
+  animation: fx2In .55s ease forwards;
+}
+@keyframes fx2Out {
+  0% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(-28px); opacity: 0; }
+}
+@keyframes fx2In {
+  0% { transform: translateX(28px); opacity: 0; }
+  55% { opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+@keyframes fx2OutHover {
+  0% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(-28px); opacity: 0; }
+}
+@keyframes fx2InHover {
+  0% { transform: translateX(28px); opacity: 0; }
+  55% { opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+@media (hover: hover) {
+  html.fx-2-on [data-fx="2"]:hover:not(.fx-run) .fx2-ar1 {
+    animation: fx2OutHover .55s ease forwards;
+  }
+  html.fx-2-on [data-fx="2"]:hover:not(.fx-run) .fx2-ar2 {
+    animation: fx2InHover .55s ease forwards;
+  }
+}
+
+/* ============ 4. SQUARE FILL (Mediation CTA) ============ */
+html.fx-4-on [data-fx="4"] {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 48px;
+  border: 1.5px solid var(--accent);
+  transition: transform .25s ease;
+}
+html.fx-4-on [data-fx="4"] .fx4-label {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+}
+html.fx-4-on [data-fx="4"] .fx4-fill {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--accent);
+  border-radius: inherit;
+  pointer-events: none;
+  transform: scale(0);
+  transform-origin: 100% 100%;
+  transition: transform .5s cubic-bezier(.4, 0, .2, 1);
+  will-change: transform;
+}
+html.fx-4-on [data-fx="4"].fx-run .fx4-fill,
+html.fx-4-on [data-fx="4"]:focus-visible .fx4-fill {
+  transform: scale(1);
+}
+@media (hover: hover) {
+  html.fx-4-on [data-fx="4"]:hover .fx4-fill {
+    transform: scale(1);
+  }
+}
+
+/* ============ 5. TRACING OUTLINE (Achievements & Media Buttons) ============ */
+html.fx-5-on [data-fx="5"] {
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: 1px solid rgba(10, 30, 51, 0.12);
+  background: #f8fafc;
+  color: var(--bg-deep);
+  transition: none;
+}
+html.fx-5-on [data-fx="5"] .fx5-tr {
+  position: absolute;
+  display: block;
+  background: var(--accent);
+  border-radius: 2px;
+  pointer-events: none;
+}
+html.fx-5-on [data-fx="5"] .fx5-t {
+  top: 0; left: 0; right: 0; height: 2px;
+  transform: scaleX(0); transform-origin: 100% 0;
+  transition: transform .26s linear;
+}
+html.fx-5-on [data-fx="5"] .fx5-l {
+  left: 0; top: 0; bottom: 0; width: 2px;
+  transform: scaleY(0); transform-origin: 50% 0;
+  transition: transform .26s linear;
+}
+html.fx-5-on [data-fx="5"] .fx5-b {
+  bottom: 0; left: 0; right: 0; height: 2px;
+  transform: scaleX(0); transform-origin: 0 50%;
+  transition: transform .26s linear;
+}
+html.fx-5-on [data-fx="5"] .fx5-r {
+  right: 0; top: 0; bottom: 0; width: 2px;
+  transform: scaleY(0); transform-origin: 50% 100%;
+  transition: transform .26s linear;
+}
+html.fx-5-on [data-fx="5"].fx-run .fx5-t,
+html.fx-5-on [data-fx="5"]:focus-visible .fx5-t { transform: scaleX(1); transition-delay: 0s; }
+html.fx-5-on [data-fx="5"].fx-run .fx5-l,
+html.fx-5-on [data-fx="5"]:focus-visible .fx5-l { transform: scaleY(1); transition-delay: .26s; }
+html.fx-5-on [data-fx="5"].fx-run .fx5-b,
+html.fx-5-on [data-fx="5"]:focus-visible .fx5-b { transform: scaleX(1); transition-delay: .52s; }
+html.fx-5-on [data-fx="5"].fx-run .fx5-r,
+html.fx-5-on [data-fx="5"]:focus-visible .fx5-r { transform: scaleY(1); transition-delay: .78s; }
+@media (hover: hover) {
+  html.fx-5-on [data-fx="5"]:hover {
+    background: #f8fafc;
+    color: var(--bg-deep);
+  }
+  html.fx-5-on [data-fx="5"]:hover .fx5-t { transform: scaleX(1); transition-delay: 0s; }
+  html.fx-5-on [data-fx="5"]:hover .fx5-l { transform: scaleY(1); transition-delay: .26s; }
+  html.fx-5-on [data-fx="5"]:hover .fx5-b { transform: scaleX(1); transition-delay: .52s; }
+  html.fx-5-on [data-fx="5"]:hover .fx5-r { transform: scaleY(1); transition-delay: .78s; }
+}
+
+/* ============ 6. TILT CARD (Why Choose Us) ============ */
+html.fx-6-on [data-fx="6"] {
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform .55s cubic-bezier(.22, 1.2, .36, 1);
+  will-change: transform;
+}
+html.fx-6-on [data-fx="6"]:hover {
+  transform: none;
+  border-bottom-color: var(--accent);
+}
+html.fx-6-on [data-fx="6"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* ============ 8. SEND MORPH (Contact Submit) ============ */
+html.fx-8-on [data-fx="8"] {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  overflow: hidden;
+  transition: transform .25s ease;
+}
+html.fx-8-on [data-fx="8"].fx8-busy,
+html.fx-8-on [data-fx="8"].fx8-busy:hover {
+  background: var(--accent);
+  color: var(--bg-deep);
+  transform: none;
+}
+html.fx-8-on [data-fx="8"] .fx8-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .3s ease, opacity .3s ease;
+}
+html.fx-8-on [data-fx="8"] .fx8-track {
+  display: block;
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  top: 50%;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 4px;
+  background: rgba(10, 30, 51, 0.22);
+  opacity: 0;
+  transform: scaleX(.7);
+  transition: opacity .28s ease, transform .28s ease;
+  pointer-events: none;
+}
+html.fx-8-on [data-fx="8"] .fx8-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--bg-deep);
+  transform: scaleX(0);
+  transform-origin: 100% 50%;
+  transition: transform .75s cubic-bezier(.3, .8, .3, 1);
+}
+html.fx-8-on [data-fx="8"] .fx8-check {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--bg-deep);
+  opacity: 0;
+  transform: scale(.35);
+  transition: opacity .25s ease, transform .45s cubic-bezier(.3, 1.6, .5, 1);
+  pointer-events: none;
+}
+html.fx-8-on [data-fx="8"].fx8-s1 .fx8-label,
+html.fx-8-on [data-fx="8"].fx8-s3 .fx8-label {
+  opacity: 0;
+  transform: translateY(-16px);
+}
+html.fx-8-on [data-fx="8"].fx8-s1 .fx8-track {
+  opacity: 1;
+  transform: scaleX(1);
+}
+html.fx-8-on [data-fx="8"].fx8-s2 .fx8-fill {
+  transform: scaleX(1);
+}
+html.fx-8-on [data-fx="8"].fx8-s3 .fx8-track {
+  opacity: 0;
+  transform: scaleX(.7);
+}
+html.fx-8-on [data-fx="8"].fx8-s3 .fx8-check {
+  opacity: 1;
+  transform: scale(1);
+}
+html.fx-8-on .fx8-status,
+html.fx-13-on .fx8-status {
+  display: block;
+  min-height: 22px;
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  text-align: center;
+}
+
+/* ============ 9. TAB PILL GLIDE (Services Tabs) ============ */
+html.fx-9-on [data-fx="9"] {
+  position: relative;
+  isolation: isolate;
+  padding: 6px;
+  gap: 6px;
+  background: #f8fafc;
+  border: 1px solid rgba(10, 30, 51, 0.1);
+  border-radius: 16px;
+}
+html.fx-9-on [data-fx="9"] .fx9-pill {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: auto;
+  z-index: 0;
+  border-radius: 12px;
+  background: var(--bg-deep);
+  pointer-events: none;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+html.fx-9-on [data-fx="9"] .tab-btn {
+  position: relative;
+  z-index: 1;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 12px;
+  background: transparent;
+  transition: none;
+}
+html.fx-9-on [data-fx="9"] .tab-btn::before {
+  display: none;
+}
+html.fx-9-on [data-fx="9"] .tab-btn.active {
+  color: var(--accent);
+}
+@media (max-width: 768px) {
+  html.fx-9-on .tabs-container {
+    padding: 22px 14px;
+  }
+  html.fx-9-on [data-fx="9"] .tab-btn {
+    flex: 1 1 calc(50% - 6px);
+    padding: 8px 10px;
+    font-size: 0.88rem;
+    line-height: 1.25;
+    text-align: center;
+  }
+}
+
+/* ============ 10. PEN UNDERLINE (Section Headings) ============ */
+html.fx-10-on .section-title .divider {
+  opacity: 0;
+  height: 0;
+  margin: 0;
+  overflow: hidden;
+}
+html.fx-10-on [data-fx="10"] {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 4px 6px 14px;
+  cursor: pointer;
+}
+html.fx-10-on [data-fx="10"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+html.fx-10-on [data-fx="10"] .fx10-line {
+  display: block;
+  position: absolute;
+  right: 6px;
+  left: 6px;
+  bottom: 4px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 40% 60% 50% 50% / 60% 40% 60% 40%;
+  transform: scaleX(0);
+  transform-origin: 100% 50%;
+  transition: transform .6s cubic-bezier(.6, .05, .2, 1);
+  pointer-events: none;
+  will-change: transform;
+}
+html.fx-10-on [data-fx="10"].fx10-reset .fx10-line {
+  transition: none !important;
+  transform: scaleX(0) !important;
+}
+html.fx-10-on [data-fx="10"].fx10-drawn .fx10-line {
+  transform: scaleX(1);
+}
+
+/* ============ 11. FAQ PLUS -> X ============ */
+html.fx-11-on [data-fx="11"] .faq-question {
+  min-height: 58px;
+  gap: 16px;
+  transition: none;
+}
+html.fx-11-on [data-fx="11"] .faq-question:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+html.fx-11-on [data-fx="11"] .faq-question > i {
+  display: none;
+}
+html.fx-11-on [data-fx="11"] .fx11-plus {
+  display: block;
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+html.fx-11-on [data-fx="11"] .fx11-bar {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 20px;
+  height: 2.5px;
+  margin-top: -1.25px;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: transform .35s ease;
+  will-change: transform;
+}
+html.fx-11-on [data-fx="11"] .fx11-bar2 {
+  transform: rotate(90deg);
+}
+html.fx-11-on [data-fx="11"].open .fx11-bar1 {
+  transform: rotate(45deg);
+}
+html.fx-11-on [data-fx="11"].open .fx11-bar2 {
+  transform: rotate(-45deg);
+}
+html.fx-11-on [data-fx="11"] .faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  max-height: none;
+  padding: 0;
+  opacity: 1;
+  transition: none;
+}
+html.fx-11-on [data-fx="11"].open .faq-answer {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  max-height: none;
+  padding: 0;
+  opacity: 1;
+}
+html.fx-11-on [data-fx="11"] .fx11-inner {
+  display: block;
+  overflow: hidden;
+}
+html.fx-11-on [data-fx="11"] .fx11-p {
+  display: block;
+  padding: 0 30px 25px;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity .3s ease, transform .35s ease;
+}
+html.fx-11-on [data-fx="11"].open .fx11-p {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 768px) {
+  html.fx-11-on [data-fx="11"] .faq-question {
+    padding: 16px 18px;
+  }
+  html.fx-11-on [data-fx="11"] .fx11-p {
+    padding: 0 18px 20px;
+  }
+}
+
+/* ============ 12. NUMBER POP-IN (Stats) ============ */
+html.fx-12-on [data-fx="12"] {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+html.fx-12-on [data-fx="12"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+html.fx-12-on [data-fx="12"] .stat-num {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+html.fx-12-on [data-fx="12"] .fx12-num {
+  direction: ltr;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+html.fx-12-on [data-fx="12"] .fx12-num.fx12-inf {
+  font-size: 3.5rem;
+}
+html.fx-12-on [data-fx="12"] .fx12-d {
+  display: inline-block;
+}
+html.fx-12-on [data-fx="12"].fx12-run .fx12-d {
+  animation: fx12Pop .5s cubic-bezier(.3, 1.5, .5, 1) both;
+  animation-delay: calc(var(--fx12-i, 0) * 95ms);
+}
+@keyframes fx12Pop {
+  0% { transform: scale(.3); opacity: 0; }
+  60% { transform: scale(1.28); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ============ 13. FIELD ERROR SHAKE & CLEAR (Contact Form) ============ */
+html.fx-13-on [data-fx="13"] .fx13-wrap {
+  display: block;
+  position: relative;
+  width: 100%;
+}
+html.fx-13-on [data-fx="13"] .form-input {
+  min-height: 52px;
+  padding-left: 52px;
+  transition: opacity .16s ease, transform .16s ease;
+}
+html.fx-13-on [data-fx="13"] .form-input.fx13-invalid {
+  border-color: #f87171;
+  box-shadow: 0 0 0 1px #f87171;
+}
+html.fx-13-on [data-fx="13"] .form-input.fx13-shake,
+html.fx-13-on [data-fx="13"].fx13-shake {
+  animation: fx13Shake .42s ease;
+}
+html.fx-13-on [data-fx="13"] .form-input.fx13-clearing {
+  opacity: .2;
+  transform: scale(.97);
+}
+@keyframes fx13Shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-7px); }
+  30% { transform: translateX(7px); }
+  45% { transform: translateX(-5px); }
+  60% { transform: translateX(5px); }
+  80% { transform: translateX(-2px); }
+}
+html.fx-13-on [data-fx="13"] .fx13-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: rgba(226, 232, 240, 0.72);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity .2s ease;
+}
+html.fx-13-on [data-fx="13"] .fx13-clear.fx13-has-val {
+  opacity: 1;
+  color: var(--accent-light);
+}
+@media (hover: hover) {
+  html.fx-13-on [data-fx="13"] .fx13-clear:hover {
+    opacity: 1;
+    color: var(--accent);
+  }
+}
+html.fx-13-on [data-fx="13"] .fx13-err {
+  display: block;
+  margin: 7px 4px 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fca5a5;
+}
+html.fx-13-on [data-fx="13"] .fx13-err[hidden] {
+  display: none;
+}
+html.fx-13-on .form-checkbox-wrap[data-fx="13"] {
+  flex-wrap: wrap;
+}
+html.fx-13-on .form-checkbox-wrap[data-fx="13"] .fx13-err {
+  flex: 0 0 100%;
+  margin-right: 30px;
+}
+
+/* ============ 14. SPOTLIGHT (Mediation Features) ============ */
+html.fx-14-on [data-fx="14"] {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  padding: 20px 18px;
+  background: rgba(5, 17, 31, 0.44);
+  border: 1px solid rgba(197, 160, 89, 0.24);
+  touch-action: pan-y;
+  cursor: pointer;
+}
+html.fx-14-on [data-fx="14"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+html.fx-14-on [data-fx="14"] > .m-feature {
+  position: relative;
+  z-index: 1;
+  opacity: 0.36;
+}
+html.fx-14-on [data-fx="14"] .fx14-glow {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(197, 160, 89, 0.44) 0%, rgba(197, 160, 89, 0.16) 45%, rgba(197, 160, 89, 0) 72%);
+  transform: translate(calc(var(--gx, 120px) - 100px), calc(var(--gy, 60px) - 100px));
+  will-change: transform;
+}
+html.fx-14-on [data-fx="14"] .fx14-lit {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 20px 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(circle 105px at var(--sx, 75%) var(--sy, 35%), #000 0%, rgba(0, 0, 0, 0.65) 48%, rgba(0, 0, 0, 0) 76%);
+  mask-image: radial-gradient(circle 105px at var(--sx, 75%) var(--sy, 35%), #000 0%, rgba(0, 0, 0, 0.65) 48%, rgba(0, 0, 0, 0) 76%);
+}
+html.fx-14-on [data-fx="14"] .fx14-lit .m-feature {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(197, 160, 89, 0.92), 0 0 22px rgba(197, 160, 89, 0.55);
+}
+html.fx-14-on [data-fx="14"] .fx14-lit .m-feature i {
+  background: rgba(197, 160, 89, 0.25);
+  color: var(--accent-light);
+}
+html.fx-14-on [data-fx="14"] .fx14-lit.fx14-pulse {
+  animation: fx14Pulse .5s ease;
+}
+@keyframes fx14Pulse {
+  0% { opacity: .4; transform: scale(.97); }
+  55% { opacity: 1; transform: scale(1.02); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@media (max-width: 768px) {
+  html.fx-14-on [data-fx="14"] .fx14-lit {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion: reduce) {
+  .fx-sw, .fx-sw *,
+  [data-fx], [data-fx] *, [data-fx]::before, [data-fx]::after {
+    animation-duration: .001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: .001ms !important;
+    transition-delay: 0ms !important;
+  }
+  html.fx-10-on [data-fx="10"] .fx10-line {
+    transform: scaleX(1) !important;
+  }
+}
+</style>
+<script>
+(function () {
+  'use strict';
+
+  var ALL_FX = [2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14];
+  var REDUCE = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var HOVER = window.matchMedia ? window.matchMedia('(hover: hover)') : { matches: false };
+
+  var targetFx = ALL_FX.slice();
+  var isAfter = true;
+  function isOn(n) {
+    return isAfter && targetFx.indexOf(n) !== -1;
+  }
+
+  var stateHooks = [];
+  function onStateChange(fn) { stateHooks.push(fn); }
+
+  function replay(el, cls, dur) {
+    if (!el) return;
+    el.classList.remove(cls);
+    void el.offsetWidth;
+    el.classList.add(cls);
+    if (el._fxTimer) clearTimeout(el._fxTimer);
+    el._fxTimer = setTimeout(function () {
+      el.classList.remove(cls);
+      el._fxTimer = null;
+    }, dur);
+  }
+
+  function bindButtonReplay(el, fxNum, dur) {
+    function fire(fromClick) {
+      if (!isOn(fxNum)) return;
+      var now = Date.now();
+      if (fromClick && el._fxDownAt && (now - el._fxDownAt) < 350) return;
+      if (!fromClick) el._fxDownAt = now;
+      replay(el, 'fx-run', dur);
+    }
+    el.addEventListener('pointerdown', function () { fire(false); });
+    el.addEventListener('click', function () { fire(true); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') fire(false);
+    });
+    if ('IntersectionObserver' in window) {
+      var seen = false;
+      new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        if (!seen && !HOVER.matches && isOn(fxNum) && !REDUCE.matches) {
+          seen = true;
+          replay(el, 'fx-run', dur);
+        }
+      }, { threshold: 0.5 }).observe(el);
+    }
+  }
+
+  /* ---------- 2. ARROW RELAY (Hero CTA) ---------- */
+  (function () {
+    var btn = document.querySelector('.hero a.cta-btn');
+    if (!btn) return;
+    btn.setAttribute('data-fx', '2');
+    var icon = document.createElement('span');
+    icon.className = 'fx2-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    var a1 = document.createElement('span');
+    a1.className = 'fx2-ar fx2-ar1';
+    a1.textContent = '←';
+    var a2 = document.createElement('span');
+    a2.className = 'fx2-ar fx2-ar2';
+    a2.textContent = '←';
+    icon.appendChild(a1);
+    icon.appendChild(a2);
+    btn.appendChild(icon);
+    bindButtonReplay(btn, 2, 680);
+  })();
+
+  /* ---------- 4. SQUARE FILL (Mediation CTA) ---------- */
+  (function () {
+    var btn = document.querySelector('#mediation a.cta-btn');
+    if (!btn) return;
+    btn.setAttribute('data-fx', '4');
+    var label = document.createElement('span');
+    label.className = 'fx4-label';
+    while (btn.firstChild) label.appendChild(btn.firstChild);
+    var fill = document.createElement('span');
+    fill.className = 'fx4-fill';
+    fill.setAttribute('aria-hidden', 'true');
+    btn.appendChild(fill);
+    btn.appendChild(label);
+    bindButtonReplay(btn, 4, 1100);
+  })();
+
+  /* ---------- 5. TRACING OUTLINE (Achievements & Media Buttons) ---------- */
+  (function () {
+    var btns = document.querySelectorAll('#achievements a.read-more-btn, #media a.read-more-btn');
+    Array.prototype.forEach.call(btns, function (btn) {
+      btn.setAttribute('data-fx', '5');
+      ['t', 'l', 'b', 'r'].forEach(function (side) {
+        var s = document.createElement('span');
+        s.className = 'fx5-tr fx5-' + side;
+        s.setAttribute('aria-hidden', 'true');
+        btn.appendChild(s);
+      });
+      bindButtonReplay(btn, 5, 2000);
+    });
+  })();
+
+  /* ---------- 6. TILT CARD (Why Choose Us) ---------- */
+  (function () {
+    var cards = document.querySelectorAll('.why-grid .why-item:not(.media-card)');
+    if (!cards.length) return;
+    Array.prototype.forEach.call(cards, function (card) {
+      card.setAttribute('data-fx', '6');
+      var holdTimer = null;
+
+      function setTilt(ry, rx) {
+        if (REDUCE.matches) return;
+        card.style.transform = 'perspective(760px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg) translateZ(10px)';
+      }
+      function reset() {
+        card.style.transform = '';
+      }
+      function fromEvent(e) {
+        var r = card.getBoundingClientRect();
+        if (!r.width || !r.height) return { px: 0, py: 0 };
+        var px = (e.clientX - r.left) / r.width - 0.5;
+        var py = (e.clientY - r.top) / r.height - 0.5;
+        px = Math.max(-0.5, Math.min(0.5, px));
+        py = Math.max(-0.5, Math.min(0.5, py));
+        return { px: px, py: py };
+      }
+
+      card.addEventListener('pointermove', function (e) {
+        if (!isOn(6) || e.pointerType !== 'mouse' || REDUCE.matches) return;
+        var p = fromEvent(e);
+        setTilt(p.px * 16, -p.py * 16);
+      });
+      card.addEventListener('pointerleave', function (e) {
+        if (e.pointerType === 'mouse') reset();
+      });
+      card.addEventListener('pointercancel', reset);
+
+      function tapTilt(e) {
+        if (!isOn(6) || REDUCE.matches) return;
+        var amp = window.innerWidth < 600 ? 12 : 16;
+        var ry = -amp * 0.55;
+        var rx = amp * 0.45;
+        if (e && e.detail !== 0 && (e.clientX || e.clientY)) {
+          var p = fromEvent(e);
+          if (Math.abs(p.px) > 0.1 || Math.abs(p.py) > 0.1) {
+            ry = p.px * amp;
+            rx = -p.py * amp;
+          }
+        }
+        setTilt(ry, rx);
+        if (holdTimer) clearTimeout(holdTimer);
+        holdTimer = setTimeout(reset, 480);
+      }
+
+      card.addEventListener('click', tapTilt);
+      card.addEventListener('keydown', function (e) {
+        if (!isOn(6)) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          tapTilt(null);
+        }
+      });
+
+      onStateChange(function () {
+        if (isOn(6)) {
+          card.setAttribute('tabindex', '0');
+        } else {
+          if (holdTimer) clearTimeout(holdTimer);
+          reset();
+          card.removeAttribute('tabindex');
+        }
+      });
+    });
+  })();
+
+  /* ---------- 9. TAB PILL GLIDE (Services Tabs) ---------- */
+  (function () {
+    var list = document.querySelector('#services .tabs');
+    if (!list) return;
+    list.setAttribute('data-fx', '9');
+    list.setAttribute('role', 'tablist');
+
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('.tab-btn'));
+    if (!tabs.length) return;
+
+    var pill = document.createElement('span');
+    pill.className = 'fx9-pill';
+    pill.setAttribute('aria-hidden', 'true');
+    list.insertBefore(pill, list.firstChild);
+
+    tabs.forEach(function (t) {
+      t.setAttribute('role', 'tab');
+      t.setAttribute('aria-selected', t.classList.contains('active') ? 'true' : 'false');
+      var oc = t.getAttribute('onclick') || '';
+      var m = oc.match(/openTab\([^,]+,\s*'([^']+)'\)/);
+      if (m && m[1]) {
+        t.setAttribute('aria-controls', m[1]);
+        var panel = document.getElementById(m[1]);
+        if (panel) panel.setAttribute('role', 'tabpanel');
+      }
+    });
+
+    var active = list.querySelector('.tab-btn.active') || tabs[0];
+    var anim = null;
+
+    function measure(el) {
+      var lr = list.getBoundingClientRect();
+      var tr = el.getBoundingClientRect();
+      return {
+        x: tr.left - lr.left - list.clientLeft,
+        y: tr.top - lr.top - list.clientTop,
+        w: tr.width,
+        h: tr.height
+      };
+    }
+
+    function rest(r) {
+      if (!r.w || !r.h) return;
+      pill.style.width = r.w.toFixed(2) + 'px';
+      pill.style.height = r.h.toFixed(2) + 'px';
+      pill.style.transform = 'translate(' + r.x.toFixed(2) + 'px,' + r.y.toFixed(2) + 'px)';
+    }
+
+    function place() {
+      if (!active || !isOn(9)) return;
+      if (anim) { anim.cancel(); anim = null; }
+      rest(measure(active));
+    }
+
+    function glideTo(nextTab) {
+      if (!nextTab) return;
+      var prevTab = active;
+      var from = prevTab ? measure(prevTab) : null;
+      active = nextTab;
+
+      tabs.forEach(function (t) {
+        t.setAttribute('aria-selected', t === active ? 'true' : 'false');
+      });
+
+      if (!isOn(9)) return;
+
+      var to = measure(active);
+      if (anim) { anim.cancel(); anim = null; }
+      rest(to);
+
+      if (!from || REDUCE.matches || !pill.animate || to.w <= 0 || to.h <= 0) return;
+      if (Math.abs(from.x - to.x) < 0.5 && Math.abs(from.y - to.y) < 0.5 && Math.abs(from.w - to.w) < 0.5) return;
+
+      var W = to.w;
+      var H = to.h;
+      var EASE = 'cubic-bezier(.3,.8,.35,1)';
+
+      if (Math.abs(from.y - to.y) < 4) {
+        var unionX = Math.min(from.x, to.x);
+        var unionR = Math.max(from.x + from.w, to.x + to.w);
+        var unionW = Math.max(unionR - unionX, W);
+        anim = pill.animate([
+          { transform: 'translate(' + from.x.toFixed(2) + 'px,' + from.y.toFixed(2) + 'px) scale(' + (from.w / W).toFixed(5) + ',' + (from.h / H).toFixed(5) + ')', easing: EASE },
+          { transform: 'translate(' + unionX.toFixed(2) + 'px,' + to.y.toFixed(2) + 'px) scale(' + (unionW / W).toFixed(5) + ',1)', offset: 0.45, easing: EASE },
+          { transform: 'translate(' + to.x.toFixed(2) + 'px,' + to.y.toFixed(2) + 'px) scale(1,1)' }
+        ], { duration: 430, fill: 'none' });
+      } else {
+        var midX = (from.x + to.x) / 2;
+        var midY = (from.y + to.y) / 2;
+        var midSx = (((from.w / W) + 1) / 2) * 1.06;
+        var midSy = (((from.h / H) + 1) / 2) * 0.94;
+        anim = pill.animate([
+          { transform: 'translate(' + from.x.toFixed(2) + 'px,' + from.y.toFixed(2) + 'px) scale(' + (from.w / W).toFixed(5) + ',' + (from.h / H).toFixed(5) + ')', easing: EASE },
+          { transform: 'translate(' + midX.toFixed(2) + 'px,' + midY.toFixed(2) + 'px) scale(' + midSx.toFixed(5) + ',' + midSy.toFixed(5) + ')', offset: 0.45, easing: EASE },
+          { transform: 'translate(' + to.x.toFixed(2) + 'px,' + to.y.toFixed(2) + 'px) scale(1,1)' }
+        ], { duration: 400, fill: 'none' });
+      }
+      anim.onfinish = function () { anim = null; };
+    }
+
+    if (typeof window.openTab === 'function') {
+      var origOpenTab = window.openTab;
+      window.openTab = function (evt, tabName) {
+        var res = origOpenTab.apply(this, arguments);
+        var nowActive = list.querySelector('.tab-btn.active');
+        if (nowActive) glideTo(nowActive);
+        return res;
+      };
+    }
+
+    list.addEventListener('keydown', function (e) {
+      var i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      var n = -1;
+      if (e.key === 'ArrowLeft') n = i + 1;
+      else if (e.key === 'ArrowRight') n = i - 1;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = tabs.length - 1;
+      if (n < 0) return;
+      e.preventDefault();
+      n = (n + tabs.length) % tabs.length;
+      tabs[n].focus();
+      tabs[n].click();
+    });
+
+    window.addEventListener('resize', place);
+    window.addEventListener('orientationchange', function () { setTimeout(place, 200); });
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(place).observe(list);
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(place);
+    }
+    onStateChange(function () {
+      if (isOn(9)) {
+        requestAnimationFrame(place);
+      } else if (anim) {
+        anim.cancel();
+        anim = null;
+      }
+    });
+  })();
+
+  /* ---------- 10. PEN UNDERLINE (Section Headings) ---------- */
+  (function () {
+    var heads = document.querySelectorAll('.section-title h2');
+    if (!heads.length) return;
+
+    function redraw(h) {
+      if (!isOn(10)) return;
+      var line = h.querySelector('.fx10-line');
+      if (!line) return;
+      if (REDUCE.matches) {
+        h.classList.add('fx10-drawn');
+        return;
+      }
+      h.classList.remove('fx10-drawn');
+      h.classList.add('fx10-reset');
+      void line.offsetWidth;
+      h.classList.remove('fx10-reset');
+      h.classList.add('fx10-drawn');
+    }
+
+    var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && isOn(10)) {
+          entry.target.classList.add('fx10-drawn');
+        }
+      });
+    }, { threshold: 0.35 }) : null;
+
+    Array.prototype.forEach.call(heads, function (h) {
+      h.setAttribute('data-fx', '10');
+      var line = document.createElement('span');
+      line.className = 'fx10-line';
+      line.setAttribute('aria-hidden', 'true');
+      h.appendChild(line);
+
+      h.addEventListener('click', function () { redraw(h); });
+      h.addEventListener('pointerenter', function (e) {
+        if (!isOn(10) || e.pointerType !== 'mouse' || !HOVER.matches || REDUCE.matches) return;
+        var now = Date.now();
+        if (h._fxHoverAt && (now - h._fxHoverAt) < 900) return;
+        h._fxHoverAt = now;
+        redraw(h);
+      });
+      h.addEventListener('keydown', function (e) {
+        if (!isOn(10)) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          redraw(h);
+        }
+      });
+
+      if (io) io.observe(h);
+      else h.classList.add('fx10-drawn');
+    });
+
+    onStateChange(function () {
+      Array.prototype.forEach.call(heads, function (h) {
+        if (isOn(10)) {
+          h.setAttribute('tabindex', '0');
+          var r = h.getBoundingClientRect();
+          if (r.top < window.innerHeight && r.bottom > 0) {
+            redraw(h);
+          }
+        } else {
+          h.removeAttribute('tabindex');
+          h.classList.remove('fx10-drawn', 'fx10-reset');
+        }
+      });
+    });
+  })();
+
+  /* ---------- 11. FAQ PLUS -> X ---------- */
+  (function () {
+    var items = document.querySelectorAll('.faq-item');
+    if (!items.length) return;
+
+    function syncAria() {
+      Array.prototype.forEach.call(items, function (item) {
+        var q = item.querySelector('.faq-question');
+        if (q) q.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      });
+    }
+
+    Array.prototype.forEach.call(items, function (item, idx) {
+      item.setAttribute('data-fx', '11');
+      var q = item.querySelector('.faq-question');
+      var a = item.querySelector('.faq-answer');
+      if (!q || !a) return;
+
+      q.id = q.id || ('fx11-q-' + idx);
+      a.id = a.id || ('fx11-a-' + idx);
+      q.setAttribute('role', 'button');
+      q.setAttribute('tabindex', '0');
+      q.setAttribute('aria-controls', a.id);
+      q.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+      a.setAttribute('role', 'region');
+      a.setAttribute('aria-labelledby', q.id);
+
+      var plus = document.createElement('span');
+      plus.className = 'fx11-plus';
+      plus.setAttribute('aria-hidden', 'true');
+      var b1 = document.createElement('span');
+      b1.className = 'fx11-bar fx11-bar1';
+      var b2 = document.createElement('span');
+      b2.className = 'fx11-bar fx11-bar2';
+      plus.appendChild(b1);
+      plus.appendChild(b2);
+      q.appendChild(plus);
+
+      var inner = document.createElement('div');
+      inner.className = 'fx11-inner';
+      var body = document.createElement('div');
+      body.className = 'fx11-p';
+      while (a.firstChild) body.appendChild(a.firstChild);
+      inner.appendChild(body);
+      a.appendChild(inner);
+
+      q.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (typeof window.toggleFaq === 'function') window.toggleFaq(q);
+        }
+      });
+    });
+
+    if (typeof window.toggleFaq === 'function') {
+      var origToggleFaq = window.toggleFaq;
+      window.toggleFaq = function () {
+        var res = origToggleFaq.apply(this, arguments);
+        syncAria();
+        return res;
+      };
+    }
+  })();
+
+  /* ---------- 12. NUMBER POP-IN (Stats) ---------- */
+  (function () {
+    var section = document.getElementById('stats-section');
+    if (!section) return;
+    var items = Array.prototype.slice.call(section.querySelectorAll('.stat-item'));
+    if (!items.length) return;
+
+    var runners = [];
+    items.forEach(function (item) {
+      item.setAttribute('data-fx', '12');
+      var orig = item.querySelector('.stat-num');
+      if (!orig) return;
+
+      var hasTarget = orig.hasAttribute('data-target');
+      var target = hasTarget ? parseInt(orig.getAttribute('data-target'), 10) : 0;
+      var hasPlus = hasTarget && target > 999;
+      var finalText = hasTarget ? (String(target) + (hasPlus ? '+' : '')) : orig.textContent.trim();
+      var chars = Array.from(finalText);
+
+      var box = document.createElement('span');
+      box.className = 'fx12-num' + (hasTarget ? '' : ' fx12-inf');
+      var digitSpans = [];
+      chars.forEach(function (ch, idx) {
+        var sp = document.createElement('span');
+        sp.className = 'fx12-d';
+        sp.style.setProperty('--fx12-i', idx);
+        sp.textContent = ch;
+        box.appendChild(sp);
+        digitSpans.push(sp);
+      });
+      item.insertBefore(box, orig);
+
+      var raf = null;
+      var endTimer = null;
+
+      function renderNumeric(v) {
+        var s = String(v);
+        var len = String(target).length;
+        while (s.length < len) s = '0' + s;
+        for (var i = 0; i < len; i++) {
+          digitSpans[i].textContent = s.charAt(i);
+        }
+        if (hasPlus && digitSpans[len]) {
+          digitSpans[len].textContent = '+';
+        }
+      }
+
+      function run() {
+        if (!isOn(12)) return;
+        if (raf) { cancelAnimationFrame(raf); raf = null; }
+        if (endTimer) { clearTimeout(endTimer); endTimer = null; }
+        item.classList.remove('fx12-run');
+        void item.offsetWidth;
+
+        if (REDUCE.matches) {
+          if (hasTarget) renderNumeric(target);
+          return;
+        }
+
+        item.classList.add('fx12-run');
+        if (hasTarget) {
+          var start = null;
+          var dur = 780;
+          renderNumeric(0);
+          var step = function (ts) {
+            if (start === null) start = ts;
+            var p = Math.min(1, (ts - start) / dur);
+            var eased = 1 - Math.pow(1 - p, 3);
+            renderNumeric(Math.round(target * eased));
+            if (p < 1) {
+              raf = requestAnimationFrame(step);
+            } else {
+              renderNumeric(target);
+              raf = null;
+            }
+          };
+          raf = requestAnimationFrame(step);
+        }
+        endTimer = setTimeout(function () {
+          item.classList.remove('fx12-run');
+          endTimer = null;
+        }, 1500);
+      }
+
+      item.addEventListener('click', run);
+      item.addEventListener('keydown', function (e) {
+        if (!isOn(12)) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          run();
+        }
+      });
+
+      runners.push({ item: item, run: run, stop: function () {
+        if (raf) { cancelAnimationFrame(raf); raf = null; }
+        if (endTimer) { clearTimeout(endTimer); endTimer = null; }
+        item.classList.remove('fx12-run');
+      } });
+    });
+
+    function runAll() {
+      runners.forEach(function (r, idx) {
+        setTimeout(function () { r.run(); }, REDUCE.matches ? 0 : idx * 120);
+      });
+    }
+
+    var observedShown = false;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting && isOn(12) && !observedShown) {
+          observedShown = true;
+          runAll();
+        }
+      }, { threshold: 0.25 }).observe(section);
+    }
+
+    onStateChange(function () {
+      if (isOn(12)) {
+        runners.forEach(function (r) {
+          r.item.setAttribute('tabindex', '0');
+          r.item.setAttribute('role', 'button');
+        });
+        var rect = section.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          observedShown = true;
+          runAll();
+        }
+      } else {
+        runners.forEach(function (r) {
+          r.stop();
+          r.item.removeAttribute('tabindex');
+          r.item.removeAttribute('role');
+        });
+      }
+    });
+  })();
+
+  /* ---------- 8. SEND MORPH & 13. FIELD VALIDATION + FORM SAFETY LOCK ---------- */
+  (function () {
+    var form = document.querySelector('#contact form');
+    if (!form) return;
+
+    /* ALWAYS block any form submission in BOTH switch states and EVERY ?fx value */
+    form.setAttribute('action', '#contact');
+    form.setAttribute('method', 'get');
+    try { form.submit = function () { return false; }; } catch (e) {}
+
+    /* Setup Effect 8 (Submit button morph) */
+    var submitBtn = form.querySelector('button[type="submit"]');
+    var statusEl = document.createElement('p');
+    statusEl.className = 'fx8-status';
+    statusEl.setAttribute('role', 'status');
+    statusEl.setAttribute('aria-live', 'polite');
+
+    var sendBusy = false;
+    var sendTimers = [];
+    function clearSendTimers() {
+      sendTimers.forEach(clearTimeout);
+      sendTimers = [];
+    }
+    function resetSendBtn() {
+      clearSendTimers();
+      sendBusy = false;
+      if (submitBtn) {
+        submitBtn.classList.remove('fx8-busy', 'fx8-s1', 'fx8-s2', 'fx8-s3');
+      }
+    }
+
+    if (submitBtn) {
+      submitBtn.setAttribute('data-fx', '8');
+      var lbl = document.createElement('span');
+      lbl.className = 'fx8-label';
+      while (submitBtn.firstChild) lbl.appendChild(submitBtn.firstChild);
+
+      var track = document.createElement('span');
+      track.className = 'fx8-track';
+      track.setAttribute('aria-hidden', 'true');
+      var fill = document.createElement('span');
+      fill.className = 'fx8-fill';
+      track.appendChild(fill);
+
+      var check = document.createElement('span');
+      check.className = 'fx8-check';
+      check.setAttribute('aria-hidden', 'true');
+      check.textContent = '✓';
+
+      submitBtn.appendChild(lbl);
+      submitBtn.appendChild(track);
+      submitBtn.appendChild(check);
+      submitBtn.insertAdjacentElement('afterend', statusEl);
+    }
+
+    function runFx8() {
+      if (!submitBtn || sendBusy) return;
+      sendBusy = true;
+      statusEl.textContent = '';
+      clearSendTimers();
+      submitBtn.classList.add('fx8-busy');
+
+      if (REDUCE.matches) {
+        submitBtn.classList.add('fx8-s3');
+        statusEl.textContent = 'הדגמה בלבד — הפנייה לא נשלחה';
+        sendTimers.push(setTimeout(resetSendBtn, 1200));
+        return;
+      }
+
+      submitBtn.classList.add('fx8-s1');
+      sendTimers.push(setTimeout(function () { submitBtn.classList.add('fx8-s2'); }, 280));
+      sendTimers.push(setTimeout(function () { submitBtn.classList.add('fx8-s3'); }, 1180));
+      sendTimers.push(setTimeout(function () {
+        resetSendBtn();
+        statusEl.textContent = 'הדגמה בלבד — הפנייה לא נשלחה';
+      }, 2100));
+    }
+
+    /* Setup Effect 13 (Field error shake + clear button) */
+    var fieldsMeta = [];
+    var fieldConfigs = [
+      {
+        selector: 'input[name="name"]',
+        errId: 'fx13-err-name',
+        msg: 'נא להזין שם מלא',
+        check: function (v) { return v.trim().length >= 2; }
+      },
+      {
+        selector: '#phone',
+        errId: 'fx13-err-phone',
+        msg: 'נא להזין מספר נייד תקין (10 ספרות, מתחיל ב-05)',
+        check: function (v) { return /^05\d{8}$/.test(v.replace(/\D/g, '')); }
+      },
+      {
+        selector: 'input[name="email"]',
+        errId: 'fx13-err-email',
+        msg: 'נא להזין כתובת אימייל תקינה',
+        check: function (v) {
+          var t = v.trim();
+          return t === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t);
+        }
+      }
+    ];
+
+    fieldConfigs.forEach(function (cfg) {
+      var input = form.querySelector(cfg.selector);
+      if (!input || !input.parentElement) return;
+      var group = input.parentElement;
+      group.setAttribute('data-fx', '13');
+
+      var wrap = document.createElement('div');
+      wrap.className = 'fx13-wrap';
+      group.insertBefore(wrap, input);
+      wrap.appendChild(input);
+
+      var clearBtn = document.createElement('button');
+      clearBtn.type = 'button';
+      clearBtn.className = 'fx13-clear';
+      clearBtn.setAttribute('aria-label', 'ניקוי השדה');
+      clearBtn.textContent = '✕';
+      wrap.appendChild(clearBtn);
+
+      var errEl = document.createElement('p');
+      errEl.className = 'fx13-err';
+      errEl.id = cfg.errId;
+      errEl.setAttribute('role', 'alert');
+      errEl.hidden = true;
+      errEl.textContent = cfg.msg;
+      group.appendChild(errEl);
+
+      input.setAttribute('aria-describedby', cfg.errId);
+      input.setAttribute('aria-invalid', 'false');
+
+      var clearTimer = null;
+      function syncClearState() {
+        clearBtn.classList.toggle('fx13-has-val', input.value.length > 0);
+      }
+      function showError() {
+        input.classList.add('fx13-invalid');
+        input.setAttribute('aria-invalid', 'true');
+        errEl.hidden = false;
+        if (!REDUCE.matches) {
+          input.classList.remove('fx13-shake');
+          void input.offsetWidth;
+          input.classList.add('fx13-shake');
+        }
+      }
+      function clearError() {
+        input.classList.remove('fx13-invalid', 'fx13-shake');
+        input.setAttribute('aria-invalid', 'false');
+        errEl.hidden = true;
+      }
+
+      input.addEventListener('animationend', function () {
+        input.classList.remove('fx13-shake');
+      });
+      input.addEventListener('input', function () {
+        syncClearState();
+        if (input.classList.contains('fx13-invalid')) clearError();
+      });
+
+      clearBtn.addEventListener('click', function () {
+        if (!isOn(13)) return;
+        if (clearTimer) clearTimeout(clearTimer);
+        if (REDUCE.matches) {
+          input.value = '';
+          syncClearState();
+          clearError();
+          input.focus();
+          return;
+        }
+        input.classList.add('fx13-clearing');
+        clearTimer = setTimeout(function () {
+          input.value = '';
+          input.classList.remove('fx13-clearing');
+          syncClearState();
+          clearError();
+          input.focus();
+        }, 170);
+      });
+
+      syncClearState();
+      fieldsMeta.push({ input: input, check: cfg.check, showError: showError, clearError: clearError });
+    });
+
+    /* Consent checkbox validation for Effect 13 */
+    var consentBox = form.querySelector('#legal-consent');
+    var consentWrap = consentBox ? consentBox.parentElement : null;
+    var consentErr = null;
+    if (consentBox && consentWrap) {
+      consentWrap.setAttribute('data-fx', '13');
+      consentErr = document.createElement('p');
+      consentErr.className = 'fx13-err';
+      consentErr.id = 'fx13-err-consent';
+      consentErr.setAttribute('role', 'alert');
+      consentErr.hidden = true;
+      consentErr.textContent = 'נא לאשר את תנאי הפנייה';
+      consentWrap.appendChild(consentErr);
+      consentBox.setAttribute('aria-describedby', 'fx13-err-consent');
+
+      consentWrap.addEventListener('animationend', function () {
+        consentWrap.classList.remove('fx13-shake');
+      });
+      consentBox.addEventListener('change', function () {
+        if (consentBox.checked) {
+          consentErr.hidden = true;
+          consentBox.setAttribute('aria-invalid', 'false');
+        }
+      });
+    }
+
+    function validateFx13() {
+      var firstInvalid = null;
+      fieldsMeta.forEach(function (f) {
+        if (!f.check(f.input.value)) {
+          f.showError();
+          if (!firstInvalid) firstInvalid = f.input;
+        } else {
+          f.clearError();
+        }
+      });
+      if (consentBox && consentWrap && consentErr) {
+        if (!consentBox.checked) {
+          consentErr.hidden = false;
+          consentBox.setAttribute('aria-invalid', 'true');
+          if (!REDUCE.matches) {
+            consentWrap.classList.remove('fx13-shake');
+            void consentWrap.offsetWidth;
+            consentWrap.classList.add('fx13-shake');
+          }
+          if (!firstInvalid) firstInvalid = consentBox;
+        } else {
+          consentErr.hidden = true;
+          consentBox.setAttribute('aria-invalid', 'false');
+        }
+      }
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return false;
+      }
+      return true;
+    }
+
+    /* Capture-phase submit guard: ALWAYS prevents sending in every state */
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (isOn(13)) {
+        e.stopImmediatePropagation();
+        if (!validateFx13()) return;
+        if (isOn(8)) {
+          runFx8();
+        } else {
+          statusEl.textContent = 'הדגמה בלבד — הפנייה לא נשלחה';
+        }
+        return;
+      }
+      if (isOn(8)) {
+        e.stopImmediatePropagation();
+        if (typeof window.validateForm === 'function' && !window.validateForm()) return;
+        runFx8();
+      }
+    }, true);
+
+    onStateChange(function () {
+      form.noValidate = isOn(13);
+      if (!isOn(13)) {
+        fieldsMeta.forEach(function (f) { f.clearError(); });
+        if (consentErr) consentErr.hidden = true;
+        if (consentWrap) consentWrap.classList.remove('fx13-shake');
+        if (consentBox) consentBox.setAttribute('aria-invalid', 'false');
+      }
+      if (!isOn(8)) {
+        resetSendBtn();
+      }
+      if (!isOn(8) && !isOn(13)) {
+        statusEl.textContent = '';
+      }
+    });
+  })();
+
+  /* ---------- 14. SPOTLIGHT (Mediation Features) ---------- */
+  (function () {
+    var box = document.querySelector('#mediation .mediation-features');
+    if (!box) return;
+    box.setAttribute('data-fx', '14');
+
+    var glow = document.createElement('span');
+    glow.className = 'fx14-glow';
+    glow.setAttribute('aria-hidden', 'true');
+
+    var lit = document.createElement('div');
+    lit.className = 'fx14-lit';
+    lit.setAttribute('aria-hidden', 'true');
+    Array.prototype.forEach.call(box.querySelectorAll('.m-feature'), function (feat) {
+      lit.appendChild(feat.cloneNode(true));
+    });
+
+    box.appendChild(glow);
+    box.appendChild(lit);
+
+    var pulseTimer = null;
+    var posX = null;
+    var posY = null;
+
+    function setPos(x, y) {
+      var r = box.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      x = Math.max(0, Math.min(r.width, x));
+      y = Math.max(0, Math.min(r.height, y));
+      posX = x;
+      posY = y;
+      box.style.setProperty('--sx', (x / r.width * 100).toFixed(2) + '%');
+      box.style.setProperty('--sy', (y / r.height * 100).toFixed(2) + '%');
+      box.style.setProperty('--gx', x.toFixed(1) + 'px');
+      box.style.setProperty('--gy', y.toFixed(1) + 'px');
+    }
+
+    function pulse() {
+      if (!isOn(14) || REDUCE.matches) return;
+      lit.classList.remove('fx14-pulse');
+      void lit.offsetWidth;
+      lit.classList.add('fx14-pulse');
+      if (pulseTimer) clearTimeout(pulseTimer);
+      pulseTimer = setTimeout(function () {
+        lit.classList.remove('fx14-pulse');
+        pulseTimer = null;
+      }, 540);
+    }
+
+    function fromEvent(e) {
+      if (!isOn(14)) return;
+      var r = box.getBoundingClientRect();
+      setPos(e.clientX - r.left, e.clientY - r.top);
+    }
+
+    box.addEventListener('pointermove', fromEvent);
+    box.addEventListener('pointerdown', fromEvent);
+    box.addEventListener('click', pulse);
+    box.addEventListener('keydown', function (e) {
+      if (!isOn(14)) return;
+      var r = box.getBoundingClientRect();
+      var x = (posX === null) ? r.width / 2 : posX;
+      var y = (posY === null) ? r.height / 2 : posY;
+      setPos(x, y);
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        setPos(x + 20, y);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        setPos(x - 20, y);
+      } else if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        setPos(x, y + 20);
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        setPos(x, y - 20);
+      } else if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        pulse();
+      }
+    });
+
+    onStateChange(function () {
+      if (isOn(14)) {
+        box.classList.add('fx14-active');
+        if (box.tabIndex === -1) box.tabIndex = 0;
+        if (posX === null) {
+          var r = box.getBoundingClientRect();
+          setPos(r.width / 2, r.height / 2);
+        }
+      } else {
+        box.classList.remove('fx14-active');
+        box.tabIndex = -1;
+        if (pulseTimer) {
+          clearTimeout(pulseTimer);
+          pulseTimer = null;
+        }
+        lit.classList.remove('fx14-pulse');
+        posX = null;
+        posY = null;
+      }
+    });
+  })();
+
+  /* ---------- GLOBAL APPLY ---------- */
+  function apply() {
+    ALL_FX.forEach(function (n) {
+      var cls = 'fx-' + n + '-on';
+      if (isOn(n)) {
+        document.documentElement.classList.add(cls);
+      } else {
+        document.documentElement.classList.remove(cls);
+      }
+    });
+    stateHooks.forEach(function (fn) { fn(); });
+  }
+
+  /* ---------- INIT ---------- */
+  apply();
+})();
+</script>
+<style>
+/* FAULT 1: Stack number above label, centered */
+html.fx-12-on [data-fx="12"] .fx12-num {
+  display: block;
+  width: 100%;
+}
+
+/* FAULT 2: Make base list fully readable at rest */
+html.fx-14-on [data-fx="14"] > .m-feature {
+  opacity: 1;
+}
+
+/* FAULT 3: Clear button visibility & font */
+html.fx-13-on [data-fx="13"] .fx13-clear {
+  display: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html.fx-13-on [data-fx="13"] .form-input:not(:placeholder-shown) ~ .fx13-clear {
+  display: inline-flex;
+}
+</style>
+<style>
+/* ============ HERO & STATS REDESIGN — DEFAULT HIDDEN (OFF = ORIGINAL PAGE) ============ */
+.fxh-bg,
+.fxh-seam,
+.fxh-eyebrow,
+.fxh-panel-wrap,
+.fxh-closing,
+.fxh-pen-line {
+  display: none;
+}
+
+/* ============ ACTIVE STATE (ANY fx-N-on PRESENT) ============ */
+html.fx-top-on .hero {
+  position: relative;
+  overflow: hidden;
+  height: auto;
+  min-height: 0;
+  display: block;
+  text-align: right;
+  padding: 60px 24px 96px;
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(ellipse 84% 62% at 50% 0%, rgba(197, 160, 89, 0.16) 0%, rgba(197, 160, 89, 0) 64%),
+    linear-gradient(180deg, rgba(14, 42, 71, 0.84) 0%, rgba(10, 30, 51, 0.91) 58%, rgba(7, 22, 39, 0.97) 100%),
+    url('images/hero-bg.webp');
+  background-size: cover;
+  background-position: center 28%;
+}
+
+/* Architectural backdrop & top light */
+html.fx-top-on .hero .fxh-bg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+html.fx-top-on .hero .fxh-bg-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+html.fx-top-on .hero .fxh-seam {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(197, 160, 89, 0) 4%, rgba(230, 200, 133, 0.48) 50%, rgba(197, 160, 89, 0) 96%);
+}
+
+/* Hide original subtitle wall when redesign is active */
+html.fx-top-on .hero .fxh-orig-p {
+  display: none;
+}
+
+/* Two-column RTL desktop architecture, aligned to 1100px stats grid */
+html.fx-top-on .hero .hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-areas:
+    "eyebrow panel"
+    "title   panel"
+    "closing panel"
+    "cta     panel";
+  column-gap: 48px;
+  row-gap: 0;
+  align-items: center;
+}
+
+/* Staggered entrance (opacity & transform only) */
+html.fx-top-on .hero .fxh-eyebrow,
+html.fx-top-on .hero .hero-content h1,
+html.fx-top-on .hero .fxh-closing,
+html.fx-top-on .hero .fxh-panel-wrap,
+html.fx-top-on .hero a.cta-btn {
+  opacity: 0;
+  transform: translateY(12px);
+}
+html.fx-top-on .hero.fxh-entered .fxh-eyebrow {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s ease 0.04s, transform 0.5s cubic-bezier(.22, 1, .36, 1) 0.04s;
+}
+html.fx-top-on .hero.fxh-entered .hero-content h1 {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease 0.12s, transform 0.55s cubic-bezier(.22, 1, .36, 1) 0.12s;
+}
+html.fx-top-on .hero.fxh-entered .fxh-panel-wrap {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s ease 0.18s, transform 0.6s cubic-bezier(.22, 1, .36, 1) 0.18s;
+}
+html.fx-top-on .hero.fxh-entered .fxh-closing {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease 0.24s, transform 0.55s cubic-bezier(.22, 1, .36, 1) 0.24s;
+}
+html.fx-top-on .hero.fxh-entered a.cta-btn {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s ease 0.28s, transform 0.25s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* Eyebrow */
+html.fx-top-on .hero .fxh-eyebrow {
+  display: block;
+  grid-area: eyebrow;
+  justify-self: start;
+  max-width: none;
+  margin: 0 0 16px;
+  padding: 4px 12px 4px 0;
+  border-right: 3px solid var(--accent);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--accent-light);
+  letter-spacing: 0.01em;
+}
+html.fx-top-on .hero .fxh-eyebrow-em {
+  color: var(--white);
+  font-weight: 700;
+}
+
+/* Headline & Pen Underline (Effect 10 language) */
+html.fx-top-on .hero .hero-content h1 {
+  grid-area: title;
+  display: block;
+  margin: 0 0 20px;
+  padding: 0;
+  border-bottom: 0;
+  font-size: clamp(2.5rem, 3.9vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--white);
+  text-shadow: 0 4px 8px rgba(5, 17, 31, 0.45);
+  cursor: pointer;
+}
+html.fx-top-on .hero .hero-content h1:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 8px;
+  border-radius: 4px;
+}
+html.fx-top-on .hero .fxh-h1-a {
+  display: block;
+  color: var(--white);
+}
+html.fx-top-on .hero .fxh-h1-b {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  color: var(--accent-light);
+}
+html.fx-top-on .hero .fxh-pen-line {
+  display: block;
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  background: linear-gradient(270deg, var(--accent-light) 0%, var(--accent) 68%, rgba(197, 160, 89, 0.4) 100%);
+  border-radius: 40% 60% 50% 50% / 60% 40% 60% 40%;
+  transform: scaleX(0);
+  transform-origin: 100% 50%;
+  transition: transform 0.65s cubic-bezier(.6, .05, .2, 1);
+  pointer-events: none;
+  will-change: transform;
+}
+html.fx-top-on .hero .hero-content h1.fxh-pen-reset .fxh-pen-line {
+  transition: none !important;
+  transform: scaleX(0) !important;
+}
+html.fx-top-on .hero .hero-content h1.fxh-pen-drawn .fxh-pen-line {
+  transform: scaleX(1);
+}
+
+/* Closing statement */
+html.fx-top-on .hero .fxh-closing {
+  display: block;
+  grid-area: closing;
+  max-width: none;
+  margin: 0 0 28px;
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-light);
+}
+
+/* Primary CTA Button (preserves Effect 2 Arrow Relay) */
+html.fx-top-on .hero a.cta-btn {
+  grid-area: cta;
+  justify-self: start;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  margin: 0;
+  min-height: 52px;
+  padding: 12px 32px;
+  gap: 12px;
+  border-radius: 8px;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  border-bottom: 1px solid rgba(122, 92, 34, 0.55);
+  background: linear-gradient(180deg, #d8b873 0%, #c5a059 100%);
+  color: var(--bg-deep);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  box-shadow: 0 12px 24px rgba(5, 17, 31, 0.42);
+}
+html.fx-top-on .hero a.cta-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #ecd092 0%, #d4b168 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+html.fx-top-on .hero a.cta-btn:hover {
+  background: linear-gradient(180deg, #d8b873 0%, #c5a059 100%);
+  color: var(--bg-deep);
+  box-shadow: 0 12px 24px rgba(5, 17, 31, 0.42);
+  transform: translateY(-2px);
+}
+html.fx-top-on .hero a.cta-btn:hover::before,
+html.fx-top-on .hero a.cta-btn:focus-visible::before {
+  opacity: 1;
+}
+html.fx-top-on .hero a.cta-btn:active {
+  transform: translateY(0);
+}
+html.fx-top-on .hero a.cta-btn:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 4px;
+}
+
+/* Practice Areas Architectural Dossier (Spotlight + subtle 3D Tilt) */
+html.fx-top-on .hero .fxh-panel-wrap {
+  display: block;
+  grid-area: panel;
+  align-self: center;
+  position: relative;
+  padding: 0 0 12px 12px;
+  min-width: 0;
+}
+html.fx-top-on .hero .fxh-panel-wrap::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 0;
+  right: 12px;
+  bottom: 0;
+  border: 1.5px solid rgba(197, 160, 89, 0.42);
+  border-radius: 12px;
+  pointer-events: none;
+  z-index: 0;
+}
+html.fx-top-on .hero .fxh-panel {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(19, 53, 89, 0.86) 0%, rgba(10, 30, 51, 0.94) 100%);
+  border: 1px solid rgba(197, 160, 89, 0.28);
+  border-top-color: rgba(230, 200, 133, 0.56);
+  box-shadow: 0 12px 24px rgba(5, 17, 31, 0.42);
+  touch-action: pan-y;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(.22, 1.15, .36, 1);
+  will-change: transform;
+}
+html.fx-top-on .hero .fxh-panel:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 4px;
+}
+
+/* Subtle architectural corner ticks */
+html.fx-top-on .hero .fxh-corner {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  z-index: 2;
+}
+html.fx-top-on .hero .fxh-corner-tr {
+  top: 8px;
+  right: 8px;
+  border-top: 1.5px solid rgba(230, 200, 133, 0.65);
+  border-right: 1.5px solid rgba(230, 200, 133, 0.65);
+}
+html.fx-top-on .hero .fxh-corner-bl {
+  bottom: 8px;
+  left: 8px;
+  border-bottom: 1.5px solid rgba(230, 200, 133, 0.45);
+  border-left: 1.5px solid rgba(230, 200, 133, 0.45);
+}
+
+/* Spotlight layers (GPU transform & opacity only) */
+html.fx-top-on .hero .fxh-spot-glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(230, 200, 133, 0.30) 0%, rgba(197, 160, 89, 0.12) 44%, rgba(197, 160, 89, 0) 72%);
+  opacity: 0.55;
+  transform: translate3d(calc(var(--hx, 260px) - 120px), calc(var(--hy, 48px) - 120px), 0);
+  transition: opacity 0.25s ease;
+  will-change: transform, opacity;
+}
+html.fx-top-on .hero .fxh-spot-sheen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(circle, rgba(230, 200, 133, 0.14) 0%, rgba(197, 160, 89, 0.04) 48%, rgba(197, 160, 89, 0) 72%);
+  opacity: 0.45;
+  transform: translate3d(calc(var(--hx, 260px) - 90px), calc(var(--hy, 48px) - 90px), 0);
+  transition: opacity 0.25s ease;
+  will-change: transform, opacity;
+}
+html.fx-top-on .hero .fxh-panel.fxh-spot-on .fxh-spot-glow,
+html.fx-top-on .hero .fxh-panel.fxh-spot-on .fxh-spot-sheen {
+  opacity: 1;
+}
+html.fx-top-on .hero .fxh-panel.fxh-pulse .fxh-spot-sheen {
+  animation: fxhPulse 0.48s ease;
+}
+@keyframes fxhPulse {
+  0% { opacity: 0.35; }
+  45% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+
+/* Practice Areas List */
+html.fx-top-on .hero .fxh-areas {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+html.fx-top-on .hero .fxh-area {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(14, 42, 71, 0.72) 0%, rgba(8, 24, 42, 0.80) 100%);
+  border: 1px solid rgba(197, 160, 89, 0.22);
+  border-right: 3px solid var(--accent);
+  box-shadow: 0 4px 8px rgba(5, 17, 31, 0.24);
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(.22, 1, .36, 1), opacity 0.25s ease;
+}
+html.fx-top-on .hero .fxh-area::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(270deg, rgba(197, 160, 89, 0.22) 0%, rgba(197, 160, 89, 0.04) 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+html.fx-top-on .hero .fxh-area.fxh-area-active::before {
+  opacity: 1;
+}
+@media (hover: hover) {
+  html.fx-top-on .hero .fxh-area:hover {
+    transform: translateX(-4px);
+  }
+  html.fx-top-on .hero .fxh-area:hover::before {
+    opacity: 1;
+  }
+}
+html.fx-top-on .hero .fxh-area-ic {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border-radius: 8px;
+  background: rgba(197, 160, 89, 0.14);
+  border: 1px solid rgba(197, 160, 89, 0.34);
+  color: var(--accent-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+html.fx-top-on .hero .fxh-area-ic svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+html.fx-top-on .hero .fxh-area-tx {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #f8fafc;
+}
+
+/* ============ INTEGRATED STATS PLINTH (HERO -> STATS TRANSITION) ============ */
+html.fx-top-on #stats-section {
+  position: relative;
+  z-index: 10;
+  width: min(1100px, calc(100% - 48px));
+  max-width: 1100px;
+  margin: -48px auto 36px;
+  padding: 24px 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  align-items: stretch;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #123357 0%, #0a1e33 100%);
+  border: 1px solid rgba(197, 160, 89, 0.32);
+  border-top: 2px solid var(--accent-light);
+  border-bottom: 3px solid var(--accent);
+  box-shadow: 0 24px 48px rgba(5, 17, 31, 0.30);
+}
+html.fx-top-on #stats-section .stat-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 84px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.25s cubic-bezier(.22, 1, .36, 1), opacity 0.25s ease;
+}
+html.fx-top-on #stats-section .stat-item::before {
+  content: '';
+  position: absolute;
+  inset: 4px 8px;
+  border-radius: 8px;
+  background: radial-gradient(ellipse 80% 72% at 50% 0%, rgba(230, 200, 133, 0.14) 0%, rgba(197, 160, 89, 0) 76%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+html.fx-top-on #stats-section .stat-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16%;
+  bottom: 16%;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(197, 160, 89, 0) 0%, rgba(197, 160, 89, 0.44) 50%, rgba(197, 160, 89, 0) 100%);
+  pointer-events: none;
+}
+@media (hover: hover) {
+  html.fx-top-on #stats-section .stat-item:hover {
+    transform: translateY(-2px);
+  }
+  html.fx-top-on #stats-section .stat-item:hover::before {
+    opacity: 1;
+  }
+}
+html.fx-top-on #stats-section .stat-item:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: -4px;
+}
+html.fx-top-on #stats-section .stat-item:focus-visible::before {
+  opacity: 1;
+}
+
+/* Uniform baseline alignment across 17, 1000+, and ∞ (Effect 12 & fallback) */
+html.fx-top-on #stats-section .fx12-num,
+html.fx-top-on:not(.fx-12-on) #stats-section .stat-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  margin-bottom: 8px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-light);
+  text-shadow: 0 4px 8px rgba(5, 17, 31, 0.45);
+}
+html.fx-top-on #stats-section .fx12-num.fx12-inf,
+html.fx-top-on:not(.fx-12-on) #stats-section .stat-num.infinite {
+  font-size: 3.15rem !important;
+  line-height: 0.85;
+}
+html.fx-top-on #stats-section .stat-item strong {
+  color: var(--text-light);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+/* ============ TABLET & PHONE-FIRST RESPONSIVE (<= 960px / 412x915) ============ */
+@media (max-width: 960px) {
+  html.fx-top-on .hero {
+    padding: 36px 24px 64px;
+  }
+  html.fx-top-on .hero .hero-content {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "panel"
+      "closing"
+      "cta";
+    column-gap: 0;
+  }
+  html.fx-top-on .hero .fxh-eyebrow {
+    margin: 0 0 12px;
+  }
+  html.fx-top-on .hero .hero-content h1 {
+    font-size: clamp(2.125rem, 6.2vw, 2.75rem);
+    margin: 0 0 16px;
+  }
+  html.fx-top-on .hero .fxh-panel-wrap {
+    padding: 0;
+  }
+  html.fx-top-on .hero .fxh-panel-wrap::before {
+    display: none;
+  }
+  html.fx-top-on .hero .fxh-panel {
+    padding: 12px;
+  }
+  html.fx-top-on .hero .fxh-areas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  html.fx-top-on .hero .fxh-area {
+    min-height: 52px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  html.fx-top-on .hero .fxh-area-ic {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+  }
+  html.fx-top-on .hero .fxh-area-ic svg {
+    width: 16px;
+    height: 16px;
+  }
+  html.fx-top-on .hero .fxh-area-tx {
+    font-size: 0.875rem;
+  }
+  html.fx-top-on .hero .fxh-closing {
+    margin: 16px 0 20px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  html.fx-top-on .hero {
+    padding: 28px 20px 56px;
+  }
+  html.fx-top-on .hero .fxh-eyebrow {
+    font-size: 0.8125rem;
+    padding: 0 12px 0 0;
+  }
+  html.fx-top-on .hero .hero-content h1 {
+    font-size: clamp(2.125rem, 8.2vw, 2.375rem);
+    line-height: 1.14;
+  }
+  html.fx-top-on .hero .fxh-closing {
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  html.fx-top-on .hero a.cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 24px;
+  }
+  html.fx-top-on #stats-section {
+    width: calc(100% - 32px);
+    margin: -28px auto 28px;
+    padding: 16px 8px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+  }
+  html.fx-top-on #stats-section .stat-item {
+    min-height: 76px;
+    padding: 8px 4px;
+  }
+  html.fx-top-on #stats-section .fx12-num,
+  html.fx-top-on:not(.fx-12-on) #stats-section .stat-num {
+    height: 36px;
+    margin-bottom: 4px;
+    font-size: 1.75rem;
+  }
+  html.fx-top-on #stats-section .fx12-num.fx12-inf,
+  html.fx-top-on:not(.fx-12-on) #stats-section .stat-num.infinite {
+    font-size: 2.35rem !important;
+  }
+  html.fx-top-on #stats-section .stat-item strong {
+    font-size: 0.8125rem;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 380px) {
+  html.fx-top-on .hero {
+    padding: 24px 16px 52px;
+  }
+  html.fx-top-on .hero .hero-content h1 {
+    font-size: 1.9rem;
+  }
+  html.fx-top-on .hero .fxh-area {
+    padding: 8px;
+  }
+  html.fx-top-on .hero .fxh-area-tx {
+    font-size: 0.8125rem;
+  }
+}
+
+/* ============ REDUCED MOTION (NO MOVEMENT, END STATE SHOWN) ============ */
+@media (prefers-reduced-motion: reduce) {
+  html.fx-top-on .hero,
+  html.fx-top-on .hero *,
+  html.fx-top-on .hero *::before,
+  html.fx-top-on .hero *::after,
+  html.fx-top-on #stats-section,
+  html.fx-top-on #stats-section *,
+  html.fx-top-on #stats-section *::before,
+  html.fx-top-on #stats-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  html.fx-top-on .hero .fxh-eyebrow,
+  html.fx-top-on .hero .hero-content h1,
+  html.fx-top-on .hero .fxh-closing,
+  html.fx-top-on .hero .fxh-panel-wrap,
+  html.fx-top-on .hero a.cta-btn {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  html.fx-top-on .hero .fxh-pen-line {
+    transform: scaleX(1) !important;
+  }
+}
+</style>
+<script>
+(function () {
+  'use strict';
+
+  var hero = document.querySelector('.hero');
+  var content = hero ? hero.querySelector('.hero-content') : null;
+  var h1 = content ? content.querySelector('h1') : null;
+  var origP = content ? content.querySelector('p') : null;
+  var cta = content ? content.querySelector('a.cta-btn') : null;
+  if (!hero || !content || !h1 || !origP || !cta) return;
+
+  var FX_RE = /\bfx-\d+-on\b/;
+  var REDUCE = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var HOVER = window.matchMedia ? window.matchMedia('(hover: hover)') : { matches: false };
+
+  function hasAnyFx() {
+    return FX_RE.test(document.documentElement.className);
+  }
+
+  /* 1. Mark original subtitle without touching its wording */
+  origP.classList.add('fxh-orig-p');
+
+  /* 2. Architectural backdrop SVG & bottom seam */
+  var bg = document.createElement('div');
+  bg.className = 'fxh-bg';
+  bg.setAttribute('aria-hidden', 'true');
+  bg.innerHTML =
+    '<svg class="fxh-bg-svg" viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid slice" fill="none">' +
+      '<defs>' +
+        '<linearGradient id="fxhLineV" x1="0" y1="0" x2="0" y2="1">' +
+          '<stop offset="0%" stop-color="#e6c885" stop-opacity="0"/>' +
+          '<stop offset="35%" stop-color="#c5a059" stop-opacity="0.11"/>' +
+          '<stop offset="100%" stop-color="#c5a059" stop-opacity="0"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="fxhLineH" x1="0" y1="0" x2="1" y2="0">' +
+          '<stop offset="0%" stop-color="#c5a059" stop-opacity="0"/>' +
+          '<stop offset="50%" stop-color="#e6c885" stop-opacity="0.14"/>' +
+          '<stop offset="100%" stop-color="#c5a059" stop-opacity="0"/>' +
+        '</linearGradient>' +
+      '</defs>' +
+      '<line x1="120" y1="0" x2="120" y2="540" stroke="url(#fxhLineV)" stroke-width="1"/>' +
+      '<line x1="360" y1="0" x2="360" y2="540" stroke="url(#fxhLineV)" stroke-width="1"/>' +
+      '<line x1="600" y1="0" x2="600" y2="540" stroke="url(#fxhLineV)" stroke-width="1"/>' +
+      '<line x1="840" y1="0" x2="840" y2="540" stroke="url(#fxhLineV)" stroke-width="1"/>' +
+      '<line x1="1080" y1="0" x2="1080" y2="540" stroke="url(#fxhLineV)" stroke-width="1"/>' +
+      '<circle cx="255" cy="260" r="168" stroke="#c5a059" stroke-opacity="0.10" stroke-width="1"/>' +
+      '<circle cx="255" cy="260" r="244" stroke="#c5a059" stroke-opacity="0.06" stroke-width="1"/>' +
+      '<circle cx="255" cy="260" r="320" stroke="#c5a059" stroke-opacity="0.035" stroke-width="1"/>' +
+      '<line x1="95" y1="260" x2="415" y2="260" stroke="url(#fxhLineH)" stroke-width="1"/>' +
+      '<path d="M52 44V28H68M1148 44V28H1132" stroke="#e6c885" stroke-opacity="0.24" stroke-width="1.25"/>' +
+    '</svg>';
+  hero.insertBefore(bg, content);
+
+  var seam = document.createElement('div');
+  seam.className = 'fxh-seam';
+  seam.setAttribute('aria-hidden', 'true');
+  hero.appendChild(seam);
+
+  /* 3. Split real <h1> cleanly into two spans + Pen Underline (inline when OFF) */
+  var h1Raw = (h1.textContent || '').trim();
+  var dotPos = h1Raw.indexOf('.');
+  var penLine = document.createElement('span');
+  penLine.className = 'fxh-pen-line';
+  penLine.setAttribute('aria-hidden', 'true');
+
+  if (dotPos !== -1 && dotPos < h1Raw.length - 1) {
+    var s1 = document.createElement('span');
+    s1.className = 'fxh-h1-a';
+    s1.textContent = h1Raw.slice(0, dotPos + 1).trim();
+
+    var s2 = document.createElement('span');
+    s2.className = 'fxh-h1-b';
+    s2.textContent = h1Raw.slice(dotPos + 1).trim();
+    s2.appendChild(penLine);
+
+    h1.textContent = '';
+    h1.appendChild(s1);
+    h1.appendChild(document.createTextNode(' '));
+    h1.appendChild(s2);
+  } else {
+    var sw = document.createElement('span');
+    sw.className = 'fxh-h1-b';
+    sw.textContent = h1Raw;
+    sw.appendChild(penLine);
+    h1.textContent = '';
+    h1.appendChild(sw);
+  }
+
+  /* 4. Approved subtitle structured into Eyebrow, Practice Areas Dossier, and Closing line */
+  var eyebrow = document.createElement('p');
+  eyebrow.className = 'fxh-eyebrow';
+  eyebrow.appendChild(document.createTextNode('משרד עורכי דין בהוד השרון '));
+  var eyebrowEm = document.createElement('span');
+  eyebrowEm.className = 'fxh-eyebrow-em';
+  eyebrowEm.textContent = 'עם 17 שנות מצוינות';
+  eyebrow.appendChild(eyebrowEm);
+  content.insertBefore(eyebrow, h1);
+
+  var AREAS = [
+    {
+      label: 'ליטיגציה מסחרית',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M8 21h8"/><path d="M5 7l-3 7h6l-3-7z"/><path d="M19 7l-3 7h6l-3-7z"/></svg>'
+    },
+    {
+      label: 'דיני עבודה',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/><path d="M10 13v2h4v-2"/></svg>'
+    },
+    {
+      label: 'נדל"ן',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M6 21V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v16"/><path d="M10 21v-4h4v4"/><path d="M9.5 8.5h1M13.5 8.5h1M9.5 12.5h1M13.5 12.5h1"/></svg>'
+    },
+    {
+      label: 'פתרונות חוב מורכבים',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>'
+    }
+  ];
+
+  var panelWrap = document.createElement('div');
+  panelWrap.className = 'fxh-panel-wrap';
+
+  var panel = document.createElement('div');
+  panel.className = 'fxh-panel';
+
+  var spotGlow = document.createElement('span');
+  spotGlow.className = 'fxh-spot-glow';
+  spotGlow.setAttribute('aria-hidden', 'true');
+
+  var spotSheen = document.createElement('span');
+  spotSheen.className = 'fxh-spot-sheen';
+  spotSheen.setAttribute('aria-hidden', 'true');
+
+  var cornerTr = document.createElement('span');
+  cornerTr.className = 'fxh-corner fxh-corner-tr';
+  cornerTr.setAttribute('aria-hidden', 'true');
+
+  var cornerBl = document.createElement('span');
+  cornerBl.className = 'fxh-corner fxh-corner-bl';
+  cornerBl.setAttribute('aria-hidden', 'true');
+
+  var areaList = document.createElement('ul');
+  areaList.className = 'fxh-areas';
+
+  var areaNodes = [];
+  AREAS.forEach(function (item) {
+    var li = document.createElement('li');
+    li.className = 'fxh-area';
+
+    var ic = document.createElement('span');
+    ic.className = 'fxh-area-ic';
+    ic.setAttribute('aria-hidden', 'true');
+    ic.innerHTML = item.icon;
+
+    var tx = document.createElement('span');
+    tx.className = 'fxh-area-tx';
+    tx.textContent = item.label;
+
+    li.appendChild(ic);
+    li.appendChild(tx);
+    areaList.appendChild(li);
+    areaNodes.push(li);
+  });
+
+  panel.appendChild(spotGlow);
+  panel.appendChild(areaList);
+  panel.appendChild(spotSheen);
+  panel.appendChild(cornerTr);
+  panel.appendChild(cornerBl);
+  panelWrap.appendChild(panel);
+  content.insertBefore(panelWrap, cta);
+
+  var closing = document.createElement('p');
+  closing.className = 'fxh-closing';
+  closing.textContent = 'כשאתה צריך את הטובים ביותר לצידך.';
+  content.insertBefore(closing, cta);
+
+  /* 5. Pen Underline interactions on H1 */
+  var active = false;
+  var penTimer = null;
+  var enterRaf = null;
+  var lastHoverAt = 0;
+
+  function drawPen() {
+    if (!active) return;
+    if (REDUCE.matches) {
+      h1.classList.remove('fxh-pen-reset');
+      h1.classList.add('fxh-pen-drawn');
+      return;
+    }
+    h1.classList.remove('fxh-pen-drawn');
+    h1.classList.add('fxh-pen-reset');
+    void penLine.offsetWidth;
+    h1.classList.remove('fxh-pen-reset');
+    h1.classList.add('fxh-pen-drawn');
+  }
+
+  h1.addEventListener('click', drawPen);
+  h1.addEventListener('pointerenter', function (e) {
+    if (!active || e.pointerType !== 'mouse' || !HOVER.matches || REDUCE.matches) return;
+    var now = Date.now();
+    if (now - lastHoverAt < 900) return;
+    lastHoverAt = now;
+    drawPen();
+  });
+  h1.addEventListener('keydown', function (e) {
+    if (!active) return;
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      drawPen();
+    }
+  });
+
+  /* 6. Spotlight & subtle 3D Tilt on Practice Areas Dossier */
+  var posX = null;
+  var posY = null;
+  var tiltTimer = null;
+  var pulseTimer = null;
+  var activeTileTimer = null;
+
+  function setSpot(x, y) {
+    var r = panel.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    x = Math.max(0, Math.min(r.width, x));
+    y = Math.max(0, Math.min(r.height, y));
+    posX = x;
+    posY = y;
+    panel.style.setProperty('--hx', x.toFixed(1) + 'px');
+    panel.style.setProperty('--hy', y.toFixed(1) + 'px');
+  }
+
+  function setTilt(ry, rx) {
+    if (REDUCE.matches) return;
+    panel.style.transform =
+      'perspective(900px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg)';
+  }
+
+  function resetTilt() {
+    panel.style.transform = '';
+  }
+
+  function pulseSpot() {
+    if (!active || REDUCE.matches) return;
+    panel.classList.remove('fxh-pulse');
+    void panel.offsetWidth;
+    panel.classList.add('fxh-pulse');
+    if (pulseTimer) clearTimeout(pulseTimer);
+    pulseTimer = setTimeout(function () {
+      panel.classList.remove('fxh-pulse');
+      pulseTimer = null;
+    }, 520);
+  }
+
+  function highlightTile(tile) {
+    areaNodes.forEach(function (n) {
+      n.classList.toggle('fxh-area-active', n === tile);
+    });
+    if (activeTileTimer) clearTimeout(activeTileTimer);
+    if (tile) {
+      activeTileTimer = setTimeout(function () {
+        tile.classList.remove('fxh-area-active');
+        activeTileTimer = null;
+      }, 900);
+    }
+  }
+
+  panel.addEventListener('pointerenter', function (e) {
+    if (!active || e.pointerType !== 'mouse') return;
+    panel.classList.add('fxh-spot-on');
+  });
+
+  panel.addEventListener('pointermove', function (e) {
+    if (!active) return;
+    var r = panel.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    var x = e.clientX - r.left;
+    var y = e.clientY - r.top;
+    setSpot(x, y);
+    if (e.pointerType === 'mouse' && !REDUCE.matches) {
+      var px = Math.max(-0.5, Math.min(0.5, x / r.width - 0.5));
+      var py = Math.max(-0.5, Math.min(0.5, y / r.height - 0.5));
+      setTilt(px * 11, -py * 11);
+    }
+  });
+
+  panel.addEventListener('pointerleave', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    panel.classList.remove('fxh-spot-on');
+    resetTilt();
+  });
+
+  panel.addEventListener('pointercancel', function () {
+    panel.classList.remove('fxh-spot-on');
+    resetTilt();
+  });
+
+  panel.addEventListener('click', function (e) {
+    if (!active) return;
+    var r = panel.getBoundingClientRect();
+    var tile = e.target && e.target.closest ? e.target.closest('.fxh-area') : null;
+    if (tile) {
+      var tr = tile.getBoundingClientRect();
+      setSpot(tr.left - r.left + tr.width / 2, tr.top - r.top + tr.height / 2);
+      highlightTile(tile);
+    } else if (e.clientX || e.clientY) {
+      setSpot(e.clientX - r.left, e.clientY - r.top);
+    }
+    pulseSpot();
+    if (!REDUCE.matches && r.width && r.height) {
+      var px = ((posX === null ? r.width / 2 : posX) / r.width) - 0.5;
+      var py = ((posY === null ? r.height / 2 : posY) / r.height) - 0.5;
+      setTilt(px * 8, -py * 8);
+      if (tiltTimer) clearTimeout(tiltTimer);
+      tiltTimer = setTimeout(function () {
+        resetTilt();
+        tiltTimer = null;
+      }, 420);
+    }
+  });
+
+  panel.addEventListener('keydown', function (e) {
+    if (!active) return;
+    var r = panel.getBoundingClientRect();
+    var x = posX === null ? r.width * 0.72 : posX;
+    var y = posY === null ? r.height * 0.25 : posY;
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      panel.classList.add('fxh-spot-on');
+      setSpot(x + 24, y);
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      panel.classList.add('fxh-spot-on');
+      setSpot(x - 24, y);
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      panel.classList.add('fxh-spot-on');
+      setSpot(x, y + 24);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      panel.classList.add('fxh-spot-on');
+      setSpot(x, y - 24);
+    } else if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      panel.classList.add('fxh-spot-on');
+      setSpot(x, y);
+      pulseSpot();
+    }
+  });
+
+  /* 7. Sync strictly with <html> fx-N-on classes */
+  var injected = [bg, seam, eyebrow, panelWrap, closing];
+
+  function clearTimers() {
+    if (penTimer) { clearTimeout(penTimer); penTimer = null; }
+    if (tiltTimer) { clearTimeout(tiltTimer); tiltTimer = null; }
+    if (pulseTimer) { clearTimeout(pulseTimer); pulseTimer = null; }
+    if (activeTileTimer) { clearTimeout(activeTileTimer); activeTileTimer = null; }
+    if (enterRaf) { cancelAnimationFrame(enterRaf); enterRaf = null; }
+  }
+
+  function applyState() {
+    var shouldBeOn = hasAnyFx();
+    var root = document.documentElement;
+    var currentlyTagged = root.classList.contains('fx-top-on');
+
+    if (shouldBeOn === active && shouldBeOn === currentlyTagged) return;
+    active = shouldBeOn;
+    clearTimers();
+
+    if (active) {
+      if (!currentlyTagged) root.classList.add('fx-top-on');
+      origP.hidden = true;
+      injected.forEach(function (el) { el.hidden = false; });
+      h1.setAttribute('tabindex', '0');
+      panel.setAttribute('tabindex', '0');
+
+      var pr = panel.getBoundingClientRect();
+      if (pr.width && pr.height) {
+        setSpot(pr.width * 0.72, pr.height * 0.24);
+      }
+
+      if (REDUCE.matches) {
+        hero.classList.add('fxh-entered');
+        h1.classList.remove('fxh-pen-reset');
+        h1.classList.add('fxh-pen-drawn');
+      } else {
+        hero.classList.remove('fxh-entered');
+        h1.classList.remove('fxh-pen-drawn', 'fxh-pen-reset');
+        enterRaf = requestAnimationFrame(function () {
+          enterRaf = null;
+          if (!active) return;
+          hero.classList.add('fxh-entered');
+          penTimer = setTimeout(drawPen, 280);
+        });
+      }
+    } else {
+      if (currentlyTagged) root.classList.remove('fx-top-on');
+      origP.hidden = false;
+      injected.forEach(function (el) { el.hidden = true; });
+      h1.removeAttribute('tabindex');
+      panel.removeAttribute('tabindex');
+      h1.classList.remove('fxh-pen-drawn', 'fxh-pen-reset');
+      hero.classList.remove('fxh-entered');
+      panel.classList.remove('fxh-spot-on', 'fxh-pulse');
+      resetTilt();
+      highlightTile(null);
+      posX = null;
+      posY = null;
+    }
+  }
+
+  /* Initial sync + watch <html> class attribute for before/after toggles */
+  applyState();
+
+  if ('MutationObserver' in window) {
+    new MutationObserver(applyState).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class']
+    });
+  }
 })();
 </script>
 </body>
